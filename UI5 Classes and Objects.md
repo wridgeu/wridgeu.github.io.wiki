@@ -215,7 +215,7 @@ sap.ui.define([
 });
 ```
 
-
+The model can now be used within the view. Therefore you have to bind it in the respective view-controller. 
 
 ## Code in View-Controller
 ```javascript
@@ -230,13 +230,17 @@ sap.ui.define([
     return Controller.extend("someNamespace.views.main", {
       
         onInit:function(){ 	
+            //bind person object this.p to view as model "person"
             this.p = new Person({firstname:"Wouter",lastname:"Lemaire"});
             this.getView().setModel(this.p.getModel(),"person");
+            //bind skill object this.s to view as model "skill"
             this.s = new Skill({name:"name",value:"value"});
             this.getView().setModel(this.s.getModel(),"skill");
         },
         addSkill: function() {
+            //add skill (pushes new skill object to skill-array and refresh the model)
             this.p.addSkill(this.s);
+            //create new empty skill object and bind it 
             this.s = new Skill({name:"name",value:"value"});
             this.getView().setModel(this.s.getModel(),"skill");
         }
@@ -249,8 +253,56 @@ sap.ui.define([
 
 # Singleton Pattern
 
+To implement a singleton in UI5 you have to create a basic class. Instead of returning this class, you have to return a function that creates an instance of your Singleton class. This function will only make a new object/instance of the class the first time (if no instance/object exists). To know if an instance/object is already created, you can use a global variable to keep the active object/instance.
 
+```javascript
+sap.ui.define([
+  "sap/ui/base/Object",
+  "someNamespace/Folder/Person",
+  "someNamespace/Folder/Skill"
+], function(Object,Person,Skill) {
+  "use strict";
+    var instance;
+    var services = Object.extend("someNamespace.Folder.services", {
+        constructor:function(){
+            this.person = {};
+            this.skill = {};
+        },
+        setPerson:function(firstname,lastname){
+            this.person = new Person({firstname:firstname, lastname:lastname});
+        },
+        newSkill:function(skill){
+            this.person.addSkill(skill);
+        },
+        getInitialSkill:function(){
+            this.skill = new Skill({name:"name",value:"value"});
+            return this.skill;
+        }
+    });
+    return {
+            getInstance: function () {
+                if (!instance) {
+                    instance = new services();
+                }
+                return instance;
+            }
+    };
+});
+```
 
+Usage of the singleton within the UI5 project:
+
+```javascript
+services.getInstance();
+```
+
+The function _setPerson_ will create an object of the Person class. We can access all properties of the singleton instance as follows:
+
+```javascript
+services.getInstance().person
+```
+
+The function _newSkill_ will add a skill to the Person object and the function _getInitialSkill_ will create an empty Skill object.
 
 ### Credits
 All credits for the information above (and the code snippets) go to [Wouter Lemaire](https://people.sap.com/wouter.lemaire) and his fantastic blog series from 2015 as well as the UI5 documentation. 
