@@ -23,7 +23,6 @@ I myself use the [UI5 Tooling](https://github.com/SAP/ui5-tooling) or the [Easy 
 └── pom.xml
 ```
 
-
 # Basic UI5 MTA Project Folder Structure (WebIDE)
 
 ```
