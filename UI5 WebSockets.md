@@ -30,7 +30,7 @@ sap.ui.define([
     //global var
     var connection;
 
-return Controller.extend("someNamespace.Controller.Main", {
+return Controller.extend("someNamespace.controller.Main", {
 
     onInit: function(){
         //connect to the WebSocket on entry of View
@@ -56,8 +56,7 @@ return Controller.extend("someNamespace.Controller.Main", {
                 console.log(oEvt);
             });
             connection.attachMessage(function(oEvt) {
-                //receive message from SAP Backend and make decision
-                //create object from JSON String
+                //receive message from SAP Backend, transform JSON String into object and make decision
                 var someAttribute = JSON.parse(oEvt.getParameter('someAttribute'));
                 if  (someAttribute.someValue === someComparison){
                     //Websocket message received 
