@@ -1,4 +1,4 @@
-# UI5 Websockets
+# Websockets
 
 Fore more detailed information on WebSockets in UI5 [visit the official documentation](https://sapui5.hana.ondemand.com/#/api/sap.ui.core.ws) or more specific [WebSocket](https://sapui5.hana.ondemand.com/#/api/sap.ui.core.ws.WebSocket%23overview), [PCPWebSocket](https://openui5.hana.ondemand.com/api/sap.ui.core.ws.SapPcpWebSocket#overview).
 
