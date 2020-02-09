@@ -27,6 +27,16 @@ We do this like so:
 ```javascript
     nameOfParentClass.call(this);
 ```
+
+### Short explanation .bind, .call and .apply
+
+To learn more about the JavaScript keywords: .bind, .call and .apply [head over to this article](https://www.taniarascia.com/this-bind-call-apply-javascript/).
+
+* ```.bind``` - permanent binding of the ```this``` context to a function/method
+* ```.call``` / ```.apply``` - one time execution of a function/method with bound ```this``` context
+    * ```.call``` (__c__) - __c__ omma seperated transfer of arguments like ```.call(this, args)```
+    * ```.apply``` (__a__) - __a__ rray seperated transfer of arguments like ```.apply(this, [args]```
+
 ## Child Class
 ```javascript
 sap.ui.define([
