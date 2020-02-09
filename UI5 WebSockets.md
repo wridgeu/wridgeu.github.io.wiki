@@ -10,7 +10,7 @@ Overview of the WebSocket/APC interaction model in ABAP:
 
 __The following code snippet does__:
 
-* Decide which URI scheme to use
+* Decide which URI schema to use
 * * WS: for non secure connections (HTTP)
 * * WSS: for secure connections (HTTPS)
 * Build the respective SAP APC endpoint ```<SAPHost:PORT>/<PathWithinICF>/<APCName>?<specificChannel>```
