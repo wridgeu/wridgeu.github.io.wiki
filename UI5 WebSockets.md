@@ -20,6 +20,8 @@ __The following code snippet does__:
 * Attach Event-Listener to 'Message'-Event
 * * ... do something
 
+### Code Snippet
+
 ```javascript
 sap.ui.define([
     "sap/ui/core/mvc/Controller",
