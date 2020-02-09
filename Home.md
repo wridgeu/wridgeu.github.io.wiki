@@ -1,6 +1,6 @@
 ![Deployment Task](https://github.com/SAPMarco/github_pages/workflows/build%20and%20publish%20personal%20website/badge.svg)
 ![OpenUI5 logo](http://openui5.org/images/OpenUI5_new_big_side.png)
 
-This is just a 'learning' wiki. I just want to write down a few things that I've learned or found useful during development. Although I obviously won't document everything that I know or have learned because that is quite possibly way too much effort.
+This is a 'learning' wiki. I just want to write down a few things that I've learned or found useful during development. Although I obviously won't document everything that I know or have learned because that is quite possibly way too much effort.
 
-I also want to use this wiki as anchor point for myself to comeback to and maybe even share some knowledge to coworkers without sharing 100 different links to blog posts.
+I also want to use this wiki as anchor point for myself to comeback to and maybe even share some knowledge to coworkers without sharing 100 links to different blog posts.
