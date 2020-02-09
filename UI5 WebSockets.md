@@ -11,14 +11,14 @@ Overview of the WebSocket/APC interaction model in ABAP:
 __The following code snippet does__:
 
 * Decide which URI schema to use
-* * WS: for non secure connections (HTTP)
-* * WSS: for secure connections (HTTPS)
+    * WS: for non secure connections (HTTP)
+    * WSS: for secure connections (HTTPS)
 * Build the respective SAP APC endpoint ```<SAPHost:PORT>/<PathWithinICF>/<APCName>?<specificChannel>```
 * Create the WS-Connection
 * Attach Event-Listener to 'Open'-Event
-* * ... do something
+    * ... do something
 * Attach Event-Listener to 'Message'-Event
-* * ... do something
+    * ... do something
 
 ### Code Snippet
 
