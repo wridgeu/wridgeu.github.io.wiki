@@ -8,7 +8,7 @@ Overview of the WebSocket/APC interaction model in ABAP:
 [[images/apc.jpg]]
 
 
-The following code snippet does:
+__The following code snippet does__:
 
 * Decide which URI scheme to use
 * * WS: for non secure connections (HTTP)
