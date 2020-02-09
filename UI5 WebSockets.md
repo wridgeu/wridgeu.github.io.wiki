@@ -27,6 +27,7 @@ sap.ui.define([
 ], function(Controller, WebSocket) {
     "use strict";
 
+    //global var
     var connection;
 
 return Controller.extend("someNamespace.Controller.Main", {
@@ -71,3 +72,15 @@ return Controller.extend("someNamespace.Controller.Main", {
         };
     },
 });
+```
+
+### Credits
+Credits for the information above go to the UI5 and ABAP documentation. As well as the blog posts from [Horst Keller](https://people.sap.com/horst.keller) and [Masoud Aghadavoodi Jolfaei](https://people.sap.com/masoud.aghadavoodijolfaei)
+
+Links: 
+* [SAPUI5 WS Documentation](https://sapui5.hana.ondemand.com/#/api/sap.ui.core.ws)
+* [ABAP Channels Documentation](https://help.sap.com/viewer/05d041d3df1a4595a3c45f57c15e2325/7.5.9/en-US/18ef61f6415743658407d4d17f06e950.html)
+* [ABAP (Push) Channels Documentation](https://help.sap.com/doc/abapdocu_752_index_htm/7.52/de-de/abenapc.htm)
+* [ABAP Channels Blog Post](https://blogs.sap.com/2013/11/18/websocket-communication-using-abap-push-channels/)
+* [ABAP and WebSocket Blog Post](https://blogs.sap.com/2013/07/18/abap-news-for-release-740-abap-channels/)
+* [ABAP and JSON Blog Post](https://blogs.sap.com/2013/07/04/abap-news-for-release-740-abap-and-json/)
