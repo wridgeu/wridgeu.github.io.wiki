@@ -7,6 +7,6 @@
 
 ### MVC Basic
 
-[[basic_mvc.png]]
+[[images/basicmvc.png]]
 
 See also [UI5 Documentation](https://openui5.hana.ondemand.com/#/topic/91f233476f4d1014b6dd926db0e91070.html).
