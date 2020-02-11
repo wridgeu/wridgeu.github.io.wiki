@@ -5,7 +5,9 @@
 
 [[images/ui54dummies.png]]
 
-### MVC Basic
+See also [SAPUI5 for dummies](https://blogs.sap.com/2015/09/29/sapui5-for-dummies-what-is-it-and-how-does-it-work/).
+
+### Basic MVC Example
 
 [[images/basicmvc.png]]
 
