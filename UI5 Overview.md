@@ -1,7 +1,7 @@
 
 # How does it work?
 
-### [Architectural overview](https://blogs.sap.com/2015/09/29/sapui5-for-dummies-what-is-it-and-how-does-it-work/) of a UI5 Application
+### Architectural overview of a UI5 Application
 
 [[images/ui54dummies.png]]
 
