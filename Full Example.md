@@ -1,6 +1,3 @@
-
-# Full Example
-
 There will be multiple values from two input fields that will be stored within a table. Theres the object "Person" which has one or more "Skills". In the example you can add different Skills to a Person.
 
 The inheritance will look like this:

@@ -1,6 +1,3 @@
-
-# Singleton Pattern
-
 To implement a singleton in UI5 you have to create a basic class. Instead of returning this class, you have to return a function that creates an instance of your Singleton class. This function will only make a new object/instance of the class the first time (if no instance/object exists). To know if an instance/object is already created, you can use a global variable to keep the active object/instance.
 
 ```javascript

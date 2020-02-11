@@ -1,5 +1,3 @@
-# Websockets
-
 Fore more detailed information on WebSockets in UI5 [visit the official documentation](https://sapui5.hana.ondemand.com/#/api/sap.ui.core.ws) or more specific [WebSocket](https://sapui5.hana.ondemand.com/#/api/sap.ui.core.ws.WebSocket%23overview), [PCPWebSocket](https://openui5.hana.ondemand.com/api/sap.ui.core.ws.SapPcpWebSocket#overview).
 
 What is ABAP Push Channel? Refer to this [blog post](https://blogs.sap.com/2013/11/18/websocket-communication-using-abap-push-channels/) or [visit the official documentation](https://help.sap.com/doc/abapdocu_752_index_htm/7.52/de-de/abenapc.htm) for more information. Also: [ABAP JSON](https://blogs.sap.com/2013/07/04/abap-news-for-release-740-abap-and-json/), [ABAP WebSocket Communication](https://blogs.sap.com/2013/07/18/abap-news-for-release-740-abap-channels/), [ABAP Channels](https://help.sap.com/viewer/05d041d3df1a4595a3c45f57c15e2325/7.5.9/en-US/18ef61f6415743658407d4d17f06e950.html). 

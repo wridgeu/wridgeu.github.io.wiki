@@ -1,4 +1,3 @@
-# Example of a Class
 The example shows a class named "Person". It extends the UI5 base object ["__sap.ui.base.Object__"](https://sapui5.hana.ondemand.com/#/api/sap.ui.base.Object). 
 
 It consists of:
