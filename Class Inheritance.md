@@ -1,6 +1,3 @@
-
-# Class Inheritance
-
 To illustrate class inheritance I'll continue with the above example of the _Person_ class. This time however there will be a __Parent__ class from which the "_Person_" class inherits from.
 
 ## Parent Class
