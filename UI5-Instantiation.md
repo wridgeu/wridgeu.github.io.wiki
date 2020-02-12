@@ -9,7 +9,7 @@ Some might remember the classic way of instantiating a UI5 application within th
         sap.ui.require([
             "sap/ui/core/mvc/XMLView"
         ], function (XMLView) {
-            XMLView.create({viewName: "nameSpace.App"}).then(function (oView) {
+            XMLView.create({viewName: "nameSpace.testapp"}).then(function (oView) {
                 oView.placeAt("content");
             });
         });
@@ -17,7 +17,19 @@ Some might remember the classic way of instantiating a UI5 application within th
 </script>
 ```
 
-It would be placed into the body of the your index.html file like so:
+Or in regards to the [UI5 Overview](https://github.com/SAPMarco/SAPMarco.github.io/wiki/UI5-Overview) (to show Shell -> ComponentContainer):
+
+```javascript
+<script>
+    sap.ui.getCore().attachInit(function () { 
+        new sap.m.Shell({ 
+            app: new sap.ui.core.ComponentContainer({ height: "100%", name: "testapp" }) 
+            }).placeAt("content");
+        });
+</script>
+```
+
+It would be placed into the body of the your index.html file (via it's _id_) like so:
 
 ```html
 <body class="sapUiBody" id="content"></body>
