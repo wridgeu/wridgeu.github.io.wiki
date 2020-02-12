@@ -87,15 +87,15 @@ Let's have a look into our manifest.json now:
 
 ```json
 "sap.ui5": {
-		"rootView": {
-			"viewName": "namespace.testapp.view.Main",
-			"type": "XML",
-			"async": true,
-			"id": "app"
-		}
+    "rootView": {
+        "viewName": "namespace.testapp.view.Main",
+        "type": "XML",
+        "async": true,
+        "id": "app"
+    }
 ```
 
-You could overwrite this behavior by implementing the  __createContent__ method within your own component or by overwriting the default behavior of the parents (UIComponent) createContent Method in the ```init``` method of your component.
+You could overwrite this behavior by implementing the  __createContent__ method within your own component or by overwriting the default behavior of the parents (UIComponent) _createContent_ method within the ```init``` method of your component.
 
 Like so:
 
@@ -112,4 +112,4 @@ createContent : function(){
 }
 ```
 
-Now, instead of seeing our empty base application with it's title and theming, we would just have a label displaying some text.
+Now, instead of seeing our empty base application with it's title and theme, we would just have a label displaying some text.
