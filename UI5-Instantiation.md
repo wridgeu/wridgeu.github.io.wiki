@@ -17,7 +17,7 @@ Some might remember the classic way of instantiating a UI5 application within th
 </script>
 ```
 
-Or in regards to the [UI5 Overview](https://github.com/SAPMarco/SAPMarco.github.io/wiki/UI5-Overview) (to show Shell -> ComponentContainer):
+Or in regards to the [UI5 Overview](https://github.com/SAPMarco/SAPMarco.github.io/wiki/UI5-Overview) (to show _Shell_ -> _ComponentContainer_):
 
 ```javascript
 <script>
