@@ -17,18 +17,6 @@ Some might remember the classic way of instantiating a UI5 application within th
 </script>
 ```
 
-Or in regards to the [UI5 Overview](https://github.com/SAPMarco/SAPMarco.github.io/wiki/UI5-Overview) (to show _Shell_ -> _ComponentContainer_):
-
-```javascript
-<script>
-    sap.ui.getCore().attachInit(function () { 
-        new sap.m.Shell({ 
-            app: new sap.ui.core.ComponentContainer({ height: "100%", name: "testapp" }) 
-            }).placeAt("content");
-        });
-</script>
-```
-
 It would be placed into the body of the your index.html file (via it's _id_) like so:
 
 ```html
@@ -89,7 +77,6 @@ sap.ui.define([
 		}
 	});
 });
-
 ```
 
 As you can see here, within our Component.js we inherit from UIComponent and even call it's constructor at the very beginning (```init.apply(this, args)```). Now our application configuration file, the manifest.json, comes into play. As you can see at the very start of our own Component, we declared our component metadata to be our manifest and as the official [UI5 Documentation](https://sapui5.hana.ondemand.com/#/topic/b430345887f1419fba50320b57c1bdf9) already describes it:

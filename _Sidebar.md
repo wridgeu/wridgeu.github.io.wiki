@@ -3,6 +3,7 @@
 * [UI5 Folder Structure](https://github.com/SAPMarco/SAPMarco.github.io/wiki/UI5-Folder-Structure)
 * [UI5 Binding Syntax](https://github.com/SAPMarco/SAPMarco.github.io/wiki/UI5-Binding-Syntax)
 * [UI5 Instantiation](https://github.com/SAPMarco/SAPMarco.github.io/wiki/UI5-Instantiation)
+  * [Shell and ComponentContainer](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Shell-and-ComponentContainer)
 * [UI5 Classes and Objects](https://github.com/SAPMarco/SAPMarco.github.io/wiki/UI5-Classes-and-Objects)
   * [Example of a Class](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Example-of-a-Class)
   * [Class Inheritance](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Class-Inheritance)
