@@ -9,8 +9,7 @@ Which file takes care of what?
 * Index.html: _Shell_ -> _ComponentContainer_
 * Component.js: _rootElement_ -> _rootView_
 
-
-This way we create the Shell and the ComponentContainer ourselves and place them into our HTML Body-Tag.
+This way we create the Shell and the ComponentContainer ourselves and place them into our HTML Body-Tag. 
 
 ```javascript
 <script>
@@ -21,6 +20,7 @@ This way we create the Shell and the ComponentContainer ourselves and place them
         });
 </script>
 ```
+[See another example here ...](https://help.sap.com/doc/saphelp_uiaddon20/2.05/en-US/4d/f1d914e52d4b1aa0805eb01522537e/content.htm?no_cache=true)
 
 The Body-Tag:
 
