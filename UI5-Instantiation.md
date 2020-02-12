@@ -48,6 +48,8 @@ What you will find instead is something like this within your index.html:
 
 What we see here is an (on startup of the application instantiated) component which was directly declared within the Div-Tag of our HTML (with custom attributes __'data-*'__). The bootstrap attribute ```data-sap-ui-oninit="module:sap/ui/core/ComponentSupport"``` is used to enable this feature called "[declarative component support](https://sapui5.hana.ondemand.com/#/topic/82a0fcecc3cb427c91469bc537ebdddf.html)".
 
+Click [here](https://sapui5.hana.ondemand.com/#/topic/91f2d03b6f4d1014b6dd926db0e91070) for more information to bootstrap attributes.
+
 Our div here is quite similiar to the ones in the respective [UI5 Documentation](https://sapui5.hana.ondemand.com/#/topic/82a0fcecc3cb427c91469bc537ebdddf.html):
 ```XML
 <div data-sap-ui-component data-name="my.component"></div>
