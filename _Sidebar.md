@@ -10,5 +10,10 @@
   * [Full Example](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Full-Example)
   * [Singleton Pattern](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Singleton-Pattern)
   * [Credits](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Credits-UI5-Classes-and-Objects)
+* [UI5 Extensibility](https://github.com/SAPMarco/SAPMarco.github.io/wiki/UI5-Extensibility)
+  * [Extend Standard Controls](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Extend-Standard-Controls)
+  * [Create Custom Control](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Create-Custom-Control)
+  * [Bundle Custom Control in a Library](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Bundle-Custom-Control-in-a-Library)
+  * [Components](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Components)
 * [UI5 WebSockets](https://github.com/SAPMarco/SAPMarco.github.io/wiki/UI5-WebSockets)
 
