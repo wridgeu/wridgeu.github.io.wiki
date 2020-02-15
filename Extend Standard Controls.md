@@ -1,6 +1,6 @@
 # Introduction
 
-"The base class for all controls in SAPUI5 is sap.ui.core.Control. To inherit and extend the functionality, specific controls can either inherit from the base class, or from another control." - UI5 Documentation on '[Working with Controls](https://sapui5.hana.ondemand.com/#/topic/91f0a22d6f4d1014b6dd926db0e91070.html)'
+"The base class for all controls in SAPUI5 is __"sap.ui.core.Control"__. To inherit and extend the functionality, specific controls can either inherit from the base class, or from another control." - UI5 Documentation on '[Working with Controls](https://sapui5.hana.ondemand.com/#/topic/91f0a22d6f4d1014b6dd926db0e91070.html)'
 
 After having learned how [classes and objects](https://github.com/SAPMarco/SAPMarco.github.io/wiki/UI5-Classes-and-Objects) are handled in UI5, learning how to [.extend](https://sapui5.hana.ondemand.com/#/api/sap.ui.base.Object/methods/sap.ui.base.Object.extend) an already existing control will be easier. After all, UI5 controls are just classes themselves. Let's take the __"sap.m.Input"__ control as an example and have a quick look into it's [Documentation](https://sapui5.hana.ondemand.com/#/api/sap.m.Input). 
 
