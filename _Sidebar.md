@@ -15,5 +15,6 @@
   * [Create Custom Control](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Create-Custom-Control)
   * [Bundle Custom Control in a Library](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Bundle-Custom-Control-in-a-Library)
   * [Components](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Components)
+  * [Credits](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Credits-UI5-Extensibility)
 * [UI5 WebSockets](https://github.com/SAPMarco/SAPMarco.github.io/wiki/UI5-WebSockets)
 
