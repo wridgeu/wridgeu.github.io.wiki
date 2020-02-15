@@ -1,7 +1,7 @@
 
 ## About the UI5 Render Manager
 
-More information about the UI5 render ranager can be found [here ...](
+More information about the UI5 render manager can be found [here ...](
 https://sapui5.hana.ondemand.com/#/api/sap.ui.core.RenderManager)
 
 ### The old way
