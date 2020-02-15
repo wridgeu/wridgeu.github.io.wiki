@@ -145,7 +145,7 @@ Instead of just calling the renderer of our parent, we can add onto it with our 
 ```javascript
 renderer: function(oRm, oInput) {
 	//render standard control
-	sap.m.InputRenderer(oRm, oInput);
+	sap.m.InputRenderer.render(oRm, oInput);
 	//add more custom html with oRm ...
 }
 ```
