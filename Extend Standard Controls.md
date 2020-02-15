@@ -66,11 +66,16 @@ sap.ui.define([
 		onValueHelpRequest: function(oEvent) {
 			//maybe fire our own event onSomething		
 		},
+		
+		//onBeforeRendering: function(){}, 
+		
+		//onAfterRendering: function(){}, 
+		
+		//exit: function(){} ...
+		
 		// declare the use of the standard renderer 
 		// from the parent control
 		renderer: "sap.m.InputRenderer" 
-
-		//onBeforeRendering, onAfterRendering, onExit ...
 	});
 });
 ```
