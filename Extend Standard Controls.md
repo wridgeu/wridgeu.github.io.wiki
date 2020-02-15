@@ -6,7 +6,7 @@ After having learned how [classes and objects](https://github.com/SAPMarco/SAPMa
 
 See how the Input control is defined as _class_:
 
-[[images/sapmInputDocumentationDefinition]]
+[[images/sapmInputDocumentationDefinition.png]]
 
 # What are Controls made of?
 
