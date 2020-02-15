@@ -9,3 +9,4 @@
 * [The Comprehensive Guide on SAPUI5, 2016](https://www.amazon.de/SAPUI5-Comprehensive-Guide-PRESS-englisch/dp/1493213202)
 * [UI5ConBE, 2020](https://openui5.org/ui5con/)
 * [SAPUI5 Library with Custom Controls](https://blogs.sap.com/2018/01/15/step-by-step-procedure-to-create-sapui5-library-with-custom-controls-and-consume-the-library-into-sapui5-applications/)
+* [Creating Custom Controls, Nabisoft](https://www.nabisoft.com/tutorials/sapui5/creating-custom-controls-in-sapui5#Step2-6)
