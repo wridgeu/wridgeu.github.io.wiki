@@ -7,7 +7,6 @@ https://sapui5.hana.ondemand.com/#/api/sap.ui.core.RenderManager)
 ### The old way
 
 ```javascript
-//the old way
 renderer: function(oRM, oCustomControl){
     oRM.write("<div");
     oRM.writeControlData(oCustomControl);
