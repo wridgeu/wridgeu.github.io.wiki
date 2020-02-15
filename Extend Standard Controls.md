@@ -24,7 +24,8 @@ Controls [consist](https://sapui5.hana.ondemand.com/#/topic/91f0a22d6f4d1014b6dd
   * aggregations
   * associations
 * Methods
-  * e.g. _Renderer_  
+* Renderer
+  * also a method (but a "special" one)  
 
 More information about the metadata of a control [here ...](https://sapui5.hana.ondemand.com/#/topic/7b52540d9d8c4e00b9723151622bbb64)
 
@@ -140,12 +141,14 @@ sap.ui.define([
 
 ### Alternative way of declaring Renderer
 
-Instead of just calling the renderer of our parent, we can add onto it with our own custom html.
+Instead of just calling the renderer of our parent, we can add onto it with our own custom HTML.
+
+The oRM is the "SAPUI5 Render Manager" that can be used to write strings and control properties to the HTML page.
 
 ```javascript
-renderer: function(oRm, oInput) {
+renderer: function(oRM, oInput) {
 	//render standard control
-	sap.m.InputRenderer.render(oRm, oInput);
+	sap.m.InputRenderer.render(oRM, oInput);
 	//add more custom html with oRm ...
 }
 ```
@@ -172,4 +175,3 @@ After having declared your XML-Namespace, you're free to use your control within
 # Full Example of an Extension
 
 The example was mainly taken from a very helpful SAP Community [blog post here](https://blogs.sap.com/2020/02/13/how-to-extend-a-standard-sapui5-control/). His github example app can be found [here](https://github.com/Sagi44/ExtendedSAPUI5Control).
-
