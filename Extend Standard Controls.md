@@ -46,7 +46,7 @@ sap.ui.define([
 				//some aggregations (e.g. Item)
 			},
 			associations: {
-				//some associations (e.g. Label + Field)
+				//some associations (e.g. Label -> Field)
 			},
 			events: {
 				//some event (e.g. onSomething)
@@ -76,7 +76,7 @@ sap.ui.define([
 
 ### Firing an Event
 
-Maybe you want to react on standard [browser events](https://help.sap.com/doc/erp_hcm_ias2_2014_01/2.0INITIALSHIPMENT/en-US/91/f1b3856f4d1014b6dd926db0e91070/content.htm?no_cache=true). In the following example we react on the standard browser event when somebody presses the 'Enter'-key. Then we fire our custom event which had to be declared in the metadata of our extending class. 
+Maybe you want to react on standard [browser events](https://help.sap.com/doc/erp_hcm_ias2_2014_01/2.0INITIALSHIPMENT/en-US/91/f1b3856f4d1014b6dd926db0e91070/content.htm?no_cache=true). In the following example we react on the pseudo standard "sapenter". Then we fire our custom event which had to be declared in the event section of the metadata in our (extending) class. 
 
 ```javascript
 // react on standard event 'Enter' and add functionality
