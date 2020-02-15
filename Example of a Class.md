@@ -11,7 +11,7 @@ sap.ui.define([
   "sap/ui/model/json/JSONModel"
 ], function(Object, JSONModel) {
   "use strict";
-    return Object.extend("someNamespace.Folder.Person", {
+    return Object.extend("some.Namespace.Folder.Person", {
         constructor: function(data) {
             if (data) {
                 this.firstname = data.firstname;

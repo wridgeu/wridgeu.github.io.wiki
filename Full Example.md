@@ -13,7 +13,7 @@ sap.ui.define([
   "sap/ui/model/json/JSONModel"
 ], function(Object,JSONModel) {
     "use strict";
-        return Object.extend("someNamespace.Folder.BaseObject", {
+        return Object.extend("some.Namespace.Folder.BaseObject", {
         constructor: function() {
             this.model = new JSONModel();
             this.model.setData(this);
@@ -33,10 +33,10 @@ This could probably be replaced with the 'observe'-property of JSONModels, which
 
 ```javascript
 sap.ui.define([
-    "someNamespace/Folder/BaseObject"
+    "some/Namespace/Folder/BaseObject"
 ], function(BaseObject) {
   "use strict";
-    return BaseObject.extend("someNamespace.Folder.Person", {
+    return BaseObject.extend("some.Namespace.Folder.Person", {
         constructor: function(data) {
             BaseObject.call(this);
             if(data){
@@ -62,10 +62,10 @@ The Skill class holds the _name_ and _value_ attributes and inherits from the Pa
 ## Child Class - Skill
 ```javascript
 sap.ui.define([
-    "someNamespace/Folder/BaseObject"
+    "some.Namespace/Folder/BaseObject"
 ], function(BaseObject) {
   "use strict";
-  return BaseObject.extend("someNamespace.Folder.Skill", {
+  return BaseObject.extend("some.Namespace.Folder.Skill", {
       constructor: function(data) {
         BaseObject.call(this);
         if(data){
@@ -84,12 +84,12 @@ The model can now be used within the view. Therefore you have to bind it in the 
 sap.ui.define([
     "sap/ui/core/mvc/Controller",
     "sap/ui/model/json/JSONModel",
-    "someNamespace/Folder/Person",
-    "someNamespace/Folder/Skill"
+    "some.Namespace/Folder/Person",
+    "some.Namespace/Folder/Skill"
 ], function (Controller, JSONModel, Person, Skill) {
     "use strict";
 
-    return Controller.extend("someNamespace.views.main", {
+    return Controller.extend("some.Namespace.views.main", {
       
         onInit:function(){ 	
             //bind person object this.p to view as model "person"

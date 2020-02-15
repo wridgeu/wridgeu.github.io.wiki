@@ -30,7 +30,7 @@ sap.ui.define([
     //global var
     var connection;
 
-return Controller.extend("someNamespace.controller.Main", {
+return Controller.extend("some.Namespace.controller.Main", {
 
     onInit: function(){
         //connect to the WebSocket on entry of View

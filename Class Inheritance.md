@@ -7,7 +7,7 @@ sap.ui.define([
   "sap/ui/model/json/JSONModel"
 ], function(Object,JSONModel) {
   "use strict";
-    return Object.extend("someNamespace.Folder.BaseObject", {
+    return Object.extend("some.Namespace.Folder.BaseObject", {
         constructor: function() {
             this.model = new JSONModel();
             this.model.setData(this);
@@ -37,10 +37,10 @@ To learn more about the JavaScript keywords: .bind, .call and .apply [head over 
 ## Child Class
 ```javascript
 sap.ui.define([
-    "someNamespace/Folder/BaseObject"
+    "some/Namespace/Folder/BaseObject"
 ], function(BaseObject) {
   "use strict";
-    return BaseObject.extend("someNamespace.Folder.Person", {
+    return BaseObject.extend("some.Namespace.Folder.Person", {
         constructor: function(data) {
             BaseObject.call(this);
             if(data){

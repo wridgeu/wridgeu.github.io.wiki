@@ -3,12 +3,12 @@ To implement a singleton in UI5 you have to create a basic class. Instead of ret
 ```javascript
 sap.ui.define([
   "sap/ui/base/Object",
-  "someNamespace/Folder/Person",
-  "someNamespace/Folder/Skill"
+  "some/Namespace/Folder/Person",
+  "some/Namespace/Folder/Skill"
 ], function(Object,Person,Skill) {
   "use strict";
     var instance;
-    var services = Object.extend("someNamespace.Folder.services", {
+    var services = Object.extend("some.Namespace.Folder.Services", {
         constructor:function(){
             this.person = {};
             this.skill = {};
