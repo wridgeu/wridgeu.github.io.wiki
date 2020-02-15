@@ -126,13 +126,13 @@ sap.ui.define([
 				}
 			});
 			//set instantiated aggregation
-			that.setAggregation("someIdButton", this.oButton);
+			that.setAggregation("button", this.oButton);
 		},
 
 		renderer: function(oRm, oCustomControl){
 			//since we just inherit from Control there is no parent renderer
 			//render our aggregation:
-			oRm.renderControl(oCustomControl.getAggregation("someIdButton"));
+			oRm.renderControl(oCustomControl.getAggregation("button"));
 		}
 	})
 });
