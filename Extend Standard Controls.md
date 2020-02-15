@@ -153,6 +153,8 @@ renderer: function(oRM, oInput) {
 }
 ```
 
+More information specifically about the UI5 Render Manager [here ...](https://github.com/SAPMarco/SAPMarco.github.io/wiki/UI5-Render-Manager)
+
 ## Using the extended control in our XML View
 
 In order to use a custom control you have to declare an XML-Namespace.
