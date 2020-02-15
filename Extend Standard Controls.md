@@ -109,7 +109,7 @@ sap.ui.define([
 				}
 			},
 			associations: {
-				//some associations (e.g. Label + Field)
+				//some associations
 			},
 			events: {
 				press: {}
@@ -117,7 +117,9 @@ sap.ui.define([
 		},
 
 		init: function(){
+			//save our context to 'that'
 			var that = this;
+			//create new button control
 			this.oButton = new Button({
 				press: function(oEvt){
 					that.firePress(oEvt);
@@ -138,7 +140,7 @@ sap.ui.define([
 
 ### Alternative way of declaring Renderer
 
-Instead of just calling the parent controls renderer we can call the parent and add onto it with our own custom html.
+Instead of just calling the renderer of our parent, we can add onto it with our own custom html.
 
 ```javascript
 renderer: function(oRm, oInput) {
