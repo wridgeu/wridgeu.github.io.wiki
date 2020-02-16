@@ -78,7 +78,7 @@ sap.ui.define([
 	});
 });
 ```
-### Reacting to an Event
+### Handling an Event in our Control
 
 As seen in the "Control Extension Scaffold"-snippet we can also attach an event listener to already existing events of parent controls and implement the handler ourselves, the specific example would be 'attachValueHelpRequest'.
 
