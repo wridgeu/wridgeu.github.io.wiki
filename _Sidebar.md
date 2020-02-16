@@ -14,7 +14,7 @@
   * [Extend Standard Controls](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Extend-Standard-Controls)
   * [Create Custom Control](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Create-Custom-Control)
     * [UI5 Render Manager](https://github.com/SAPMarco/SAPMarco.github.io/wiki/UI5-Render-Manager)
-  * [Create Composite Control](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Create-Composite-Control)
+  * [Create XMLComposite Control](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Create-XMLComposite-Control)
   * [Bundle Custom Controls in a Library](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Bundle-Custom-Controls-in-a-Library)
   * [Components](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Components)
   * [Credits](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Credits-UI5-Extensibility)

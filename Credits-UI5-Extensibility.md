@@ -10,3 +10,6 @@
 * [UI5ConBE, 2020](https://openui5.org/ui5con/)
 * [SAPUI5 Library with Custom Controls](https://blogs.sap.com/2018/01/15/step-by-step-procedure-to-create-sapui5-library-with-custom-controls-and-consume-the-library-into-sapui5-applications/)
 * [Creating Custom Controls, Nabisoft](https://www.nabisoft.com/tutorials/sapui5/creating-custom-controls-in-sapui5#Step2-6)
+* [Create your first XMLComposite-Control, Wouter](https://blogs.sap.com/2018/05/25/create-your-first-xml-composite-control/)
+* [XMLComposite Controls UI5 Documentation](https://openui5nightly.hana.ondemand.com/#/topic/b83a4dcb7d0e46969027345b8d32fd44)
+* [XMLComposite Class UI5 Documentation](https://sapui5.hana.ondemand.com/#/api/sap.ui.core.XMLComposite%23constructor)

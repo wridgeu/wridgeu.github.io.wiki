@@ -76,8 +76,6 @@ After having declared the XML-Namespace, we're free to use our control within th
 
 ## How could we make it more 'custom'?
 
-As of now we're reusing an already existing control in our custom control. We could for example use the "[sap.ui.core.HTML](https://sapui5.hana.ondemand.com/#/api/sap.ui.core.HTML)" control in order to embed more custom HTML while benefitting from the capabilities of controls like 'Data Binding'. Or we write our custom HTML within our renderer. The list goes on ... 
-
-
+As of now we're reusing an already existing control in our custom control. We could for example use the "[sap.ui.core.HTML](https://sapui5.hana.ondemand.com/#/api/sap.ui.core.HTML)" control in order to embed more custom HTML while benefitting from the capabilities of controls like 'Data Binding'. Or we write our custom HTML within our renderer. As of now, only using different - already existing - controls as aggregation you, could say this is just a "composite control".
 
 For more information about custom controls see the [UI5 documentation](https://sapui5.hana.ondemand.com/#/topic/d12d2ee6a5454d799358d425f9e7c4db).
