@@ -4,7 +4,7 @@ An XMLComposite-Control is basically like a custom control without the renderer.
 
 The two main parts of an XML-Composite Control are:
 
-* JS file - containing the API (metadata) for our control and other functions like the already known _init_ or _onAfterRendering_. Inheriting from _"[sap/ui/core/XMLComposite](https://sapui5.hana.ondemand.com/#/api/sap.ui.core.XMLComposite)"_.
+* JS file - containing the API (metadata) for our control and other functions like the already known _init_ or _onAfterRendering_. Inheriting from "_[sap/ui/core/XMLComposite](https://sapui5.hana.ondemand.com/#/api/sap.ui.core.XMLComposite)_".
 * XML file - consists of an XML fragment that we can use to build our UI. It replaces the renderer function of the control.
 
 ## When to use XMLComposite Controls?
@@ -34,7 +34,7 @@ Our folder structure could look like this:
 
 ## Creating the XMLComposite-UI
 
-As already mentioned the UI of the XMLComposite Control is declared within the "_someCompositeControlName.control.xml_"-file. Quite simple, just already known XML, except for those bindings we can see "{$this>property}". In fact we bind our control attributes to properties defined within our actual control implementation API (metadata).
+As already mentioned the UI of the XMLComposite Control is declared within the "__someCompositeControlName.control.xml__"-file. Quite simple, just already known XML, except for those bindings we can see "__{$this>property}__". In fact we bind our control attributes to properties defined within our actual control implementation API (metadata).
 
 ```XML
 <core:FragmentDefinition 
@@ -51,7 +51,7 @@ As already mentioned the UI of the XMLComposite Control is declared within the "
 
 ## Implementing the XMLComposite-Control
 
-By now this should look quite familiar to us. It's a basic class inheritance. We inherit from _"[sap/ui/core/XMLComposite](https://sapui5.hana.ondemand.com/#/api/sap.ui.core.XMLComposite)"_ and add our own API (metadata) with it's properties and events. Here we can see the properties previously used within our XMLComposite-UI e.g. "{$this>value}". 
+By now this should look quite familiar to us. It's a basic class inheritance. We inherit from _"[sap/ui/core/XMLComposite](https://sapui5.hana.ondemand.com/#/api/sap.ui.core.XMLComposite)"_ and add our own API (metadata) with it's properties and events. Here we can see the properties previously used within our XMLComposite-UI e.g. "__{$this>value}__". 
 
 Remember: We have no renderer function here as our fragment takes care of the presentation.
 
@@ -100,4 +100,4 @@ __Note__: The 'onPress'-method is being implemented in our View-Controller.
 <xmlComposite:someControlName label="LabelText" value="someValue" compositeControlEvent="onPress" />
 ```
 
-More information in the [credits](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Credits-UI5-Extensibility), also check out [Wouters](https://blogs.sap.com/2018/05/25/create-your-first-xml-composite-control/) Blog on this topic as I basically took his example.
+More information in the [credits](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Credits-UI5-Extensibility), also check out [Wouters](https://blogs.sap.com/2018/05/25/create-your-first-xml-composite-control/) blog post on this topic as I basically took his example.
