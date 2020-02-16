@@ -73,27 +73,26 @@ sap.ui.define([
 		// declare the use of the standard renderer 
 		// from the parent control
 		renderer: "sap.m.InputRenderer"
-				
+
 		//exit: function(){} ...
 	});
 });
 ```
 ### Reacting to an Event
 
-As seen in the "Control Extension Scaffold"-snippet we can also attach an event listener to already existing events of the parent controls and implement the handler ourselves, the specific example would be 'attachValueHelpRequest'.
+As seen in the "Control Extension Scaffold"-snippet we can also attach an event listener to already existing events of parent controls and implement the handler ourselves, the specific example would be 'attachValueHelpRequest'.
 
 ```javascript
 init: function() {
 			//call constructor of parent
-			Input.prototype.init.call(this);
-			// add event listener to the 
-			// already existing ValueHelpRequest event
-			this.attachValueHelpRequest(this.onValueHelpRequest);
-		},
-		//implement our handling
-		onValueHelpRequest: function(oEvent) {
-			//maybe fire our own event or use some setter/getter		
-		},
+	Input.prototype.init.call(this);
+	// add event listener to the already existing ValueHelpRequest event
+	this.attachValueHelpRequest(this.onValueHelpRequest);
+},
+//implement our handling
+onValueHelpRequest: function(oEvent) {
+	//maybe fire our own event or use some setter/getter		
+},
 ```
 
 ### Firing an Event
