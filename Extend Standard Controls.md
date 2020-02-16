@@ -135,18 +135,12 @@ sap.ui.define([
 	], function(Control, Button){
 	return Control.extend("some.Namespace.Folder.controlName", {
 		metadata: {
-			properties: {
-				//some properties
-			},
 			aggregations: {
 				button: {
 					type: "sap.m.Button",
 					multiple: false,
 					visibility: "hidden" 
 				}
-			},
-			associations: {
-				//some associations
 			},
 			events: {
 				press: {}
@@ -167,7 +161,6 @@ sap.ui.define([
 		},
 
 		renderer: function(oRm, oCustomControl){
-			//since we just inherit from Control there is no parent renderer
 			//render our aggregation:
 			oRm.renderControl(oCustomControl.getAggregation("button"));
 		}
@@ -177,7 +170,7 @@ sap.ui.define([
 
 ### Alternative way of declaring Renderer
 
-The oRM is the "SAPUI5 Render Manager" that can be used to write strings and control properties to the HTML page. Instead of just calling the renderer of our parent, we can add onto it with our own custom HTML.
+The oRM is the "SAPUI5 Render Manager" that can be used to write strings and control properties to the HTML page. Instead of just calling the renderer of our parent, we could add onto it with our own custom HTML.
 
 ```javascript
 renderer: function(oRM, oInput) {
