@@ -15,3 +15,7 @@ But it doesn't stop with only controls. You can even extend the UI5 tooling or t
 * [FioriLaunchpad Extensions on Github](https://github.com/FiddleWookie/FioriLaunchpadExtensions)
 * [SAP Documentation on Fiori Extensibility](https://help.sap.com/viewer/webide-flpextensibility)
 * [UI5ers Buzz #16, Blog on Extending Launchpad](https://blogs.sap.com/2017/10/19/extend-the-sap-fiori-launchpad-with-templates-available-in-sap-web-ide/)
+
+## Corresponding Playground
+
+You can find my own 'playground' application repository [here on github](https://github.com/SAPMarco/UI5-control-example).
