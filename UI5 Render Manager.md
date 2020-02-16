@@ -4,6 +4,8 @@
 More information about the UI5 render manager can be found [here ...](
 https://sapui5.hana.ondemand.com/#/api/sap.ui.core.RenderManager)
 
+... or within the [documentation](https://sapui5.hana.ondemand.com/#/topic/91f393916f4d1014b6dd926db0e91070).
+
 ### The old way
 
 ```javascript
@@ -38,7 +40,7 @@ __Rendered in HTML__
 
 [[images/CustomControl_oRM_Neu.png]]
 
-Rendered with small adjustment to _.openStart_ method, following a hint in the UI5 Documentation about optimiziation of the renderer. Here, instead of giving the entire element as second parameter we just hand over the Id where we can add our own suffix.
+Rendered with small adjustment to _.openStart_ method, following a hint in the UI5 Documentation about optimization of the renderer. Here, instead of giving the entire element as second parameter we just hand over the Id where we can add our own suffix.
 
 ```javascript
 oRM.openStart("div", oCustomControl.getId()+"-suffix")

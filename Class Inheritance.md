@@ -31,8 +31,8 @@ To learn more about the JavaScript keywords: .bind, .call and .apply [head over 
 
 * ```.bind``` - permanent binding of the ```this``` context to a function/method
 * ```.call``` / ```.apply``` - one time execution of a function/method with bound ```this``` context
-    * ```.call``` (__c__) - __c__ omma seperated transfer of arguments like ```.call(this, args)```
-    * ```.apply``` (__a__) - __a__ rray seperated transfer of arguments like ```.apply(this, [args]```
+    * ```.call``` (__c__) - __c__ omma separated transfer of arguments like ```.call(this, args)```
+    * ```.apply``` (__a__) - __a__ rray separated transfer of arguments like ```.apply(this, [args]```
 
 ## Child Class
 ```javascript
@@ -55,7 +55,7 @@ sap.ui.define([
     });
 });
 ```
-There is no need to have the creation and retrieval of the model within the constructor of the _Person_ class. This is now done within the Parent of _Person_. When creating an object of the _Person_ class, it will also have the functions of the Parent class.
+There is no need to have the creation and retrieval of the model within the constructor of the _Person_ class. This is now done within the parent of _Person_. When creating an object of the _Person_ class, it will also have the functions of the Parent class.
 
 ## Code in View-Controller
 ```javascript
