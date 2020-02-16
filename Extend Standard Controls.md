@@ -70,11 +70,11 @@ sap.ui.define([
 		
 		//onAfterRendering: function(){}, 
 		
-		//exit: function(){} ...
-		
 		// declare the use of the standard renderer 
 		// from the parent control
-		renderer: "sap.m.InputRenderer" 
+		renderer: "sap.m.InputRenderer"
+				
+		//exit: function(){} ...
 	});
 });
 ```
