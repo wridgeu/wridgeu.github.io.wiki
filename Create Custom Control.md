@@ -14,11 +14,18 @@ sap.ui.define([
 
 		metadata: {
 			properties: {
-                value: 	{type : "string", defaultValue : "Your text here ..."}
+                value: 	{
+                    type : "string", 
+                    defaultValue : "Your text here ..."
+                }
 			},
 			aggregations: {
                 //visibility hidden means the aggregation is 'private'
-                _label : {type : "sap.m.Label", multiple: false, visibility : "hidden"},
+                _label : {
+                    type : "sap.m.Label", 
+                    multiple: false, 
+                    visibility : "hidden"
+                },
 			}
 		},
 
