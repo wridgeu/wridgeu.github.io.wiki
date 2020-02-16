@@ -39,7 +39,7 @@ sap.ui.define([
 		},
         //implement setter
         setValue: function (sValue) {
-			this.setProperty("value", sValue, true);
+            this.setProperty("value", sValue, true);
 			//add the text to the actual label
             this.getAggregation("_label").setText(sValue);
 		},
