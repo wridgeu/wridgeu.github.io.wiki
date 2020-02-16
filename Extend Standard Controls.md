@@ -16,7 +16,7 @@ Controls [consist](https://sapui5.hana.ondemand.com/#/topic/91f0a22d6f4d1014b6dd
 
 * Control name
   * library name (optional) + control name 
-* Control metadata
+* Control API (metadata)
   * properties
     * automatic generated getter/setter methods
   * events
