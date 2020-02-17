@@ -28,7 +28,7 @@ But where did that go? I just generated my application with it's basic scaffoldi
 Thats where the '_bootstrap_' in our index.html and the '_Component.js_' file comes into play. The application was generated as a component. Imagine that each UI5 application, even standalone applications can be created as components themselves. In other words, websites that could be embedded by other websites or the SAP Fiori-Launchpad.
 
 ### Bootstrap Example #1 - Component declared in onInit
-```javascript
+```html
 <script 
     id="sap-ui-bootstrap"
     src="/resources/sap-ui-core.js"
@@ -40,13 +40,12 @@ Thats where the '_bootstrap_' in our index.html and the '_Component.js_' file co
 </script>
 ```
 
-
 ### Bootstrap Example #2 - Component declared in HTML
 
 ```html
-<!--For simplicity's sake I removed some attributes and tags from the UI5-Bootstrap and the HTML strcuture-->
 <head>
-    <script id="sap-ui-bootstrap"
+    <script 
+        id="sap-ui-bootstrap"
         src="/resources/sap-ui-core.js"
 		data-sap-ui-async="true"
         data-sap-ui-oninit="module:sap/ui/core/ComponentSupport"
@@ -64,7 +63,7 @@ Thats where the '_bootstrap_' in our index.html and the '_Component.js_' file co
 </body>
 ```
 
-What we see here is an (on startup of the application instantiated) component which was directly declared within the a div-Tag of our HTML (with custom attributes __'data-*'__). The bootstrap attribute ```data-sap-ui-oninit="module:sap/ui/core/ComponentSupport"``` is used to enable this feature called "[declarative component support](https://sapui5.hana.ondemand.com/#/topic/82a0fcecc3cb427c91469bc537ebdddf.html)" which allows us to place our component directly into HTML.
+What we see here (example #2) is an (on startup of the application instantiated) component which was directly declared within the div-Tag of our HTML (with custom attributes __'data-*'__). The bootstrap attribute ```data-sap-ui-oninit="module:sap/ui/core/ComponentSupport"``` is used to enable this feature called "[declarative component support](https://sapui5.hana.ondemand.com/#/topic/82a0fcecc3cb427c91469bc537ebdddf.html)" which allows us to place our component directly into HTML.
 
 Click [here](https://sapui5.hana.ondemand.com/#/topic/91f2d03b6f4d1014b6dd926db0e91070) or [here](https://blogs.sap.com/2018/12/18/ui5ers-buzz-41-best-practices-for-async-loading-in-ui5/) for more information to the bootstrap attributes.
 
