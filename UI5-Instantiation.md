@@ -25,16 +25,34 @@ It would be placed into the body of the your index.html file (via it's _id_) lik
 
 But where did that go? I just generated my application with it's basic scaffolding via the [Easy UI5 Generator](https://github.com/SAP/generator-easy-ui5) and I can't seem to find this instantiation. 
 
-Thats where the Component.js file comes into play. The application was generated as a component. Imagine that each UI5 application, even standalone applications can be created as components themselves. In other words, websites that could be embedded by other websites or the SAP Fiori-Launchpad.
+Thats where bootstrap in our index.html and the Component.js file comes into play. The application was generated as a component. Imagine that each UI5 application, even standalone applications can be created as components themselves. In other words, websites that could be embedded by other websites or the SAP Fiori-Launchpad.
 
-What you will find instead is something like this within your index.html:
+### Bootstrap Example #1 - Component with onInit
+```javascript
+<script 
+    id="sap-ui-bootstrap"
+    src="/resources/sap-ui-core.js"
+    data-sap-ui-async="true"
+    data-sap-ui-onInit="module:namespace/projectname/Main"
+    data-sap-ui-resourceRoots='{
+        "namespace.projectname": "./"
+    }'>
+</script>
+```
+
+
+### Bootstrap Example #2 - Component declarative in HTML
 
 ```html
 <!--For simplicity's sake I removed some attributes and tags from the UI5-Bootstrap and the HTML strcuture-->
 <head>
     <script id="sap-ui-bootstrap"
+        src="/resources/sap-ui-core.js"
 		data-sap-ui-async="true"
-        data-sap-ui-oninit="module:sap/ui/core/ComponentSupport">
+        data-sap-ui-oninit="module:sap/ui/core/ComponentSupport"
+        data-sap-ui-resourceroots='{
+            "namespace.projectname": "./"
+        }'>
     </script>
 </head>
 <body class="sapUiBody">
@@ -46,14 +64,15 @@ What you will find instead is something like this within your index.html:
 </body>
 ```
 
-What we see here is an (on startup of the application instantiated) component which was directly declared within the Div-Tag of our HTML (with custom attributes __'data-*'__). The bootstrap attribute ```data-sap-ui-oninit="module:sap/ui/core/ComponentSupport"``` is used to enable this feature called "[declarative component support](https://sapui5.hana.ondemand.com/#/topic/82a0fcecc3cb427c91469bc537ebdddf.html)".
+What we see here is an (on startup of the application instantiated) component which was directly declared within the a div-Tag of our HTML (with custom attributes __'data-*'__). The bootstrap attribute ```data-sap-ui-oninit="module:sap/ui/core/ComponentSupport"``` is used to enable this feature called "[declarative component support](https://sapui5.hana.ondemand.com/#/topic/82a0fcecc3cb427c91469bc537ebdddf.html)" which allows us to place our component directly into HTML.
 
-Click [here](https://sapui5.hana.ondemand.com/#/topic/91f2d03b6f4d1014b6dd926db0e91070) for more information to bootstrap attributes.
+Click [here](https://sapui5.hana.ondemand.com/#/topic/91f2d03b6f4d1014b6dd926db0e91070) or [here](https://blogs.sap.com/2018/12/18/ui5ers-buzz-41-best-practices-for-async-loading-in-ui5/) for more information to the bootstrap attributes.
 
-Our div here is quite similiar to the ones in the respective [UI5 Documentation](https://sapui5.hana.ondemand.com/#/topic/82a0fcecc3cb427c91469bc537ebdddf.html):
+Our div here is quite similar to the ones in the respective [UI5 Documentation](https://sapui5.hana.ondemand.com/#/topic/82a0fcecc3cb427c91469bc537ebdddf.html):
+
 ```XML
-<div data-sap-ui-component data-name="my.component"></div>
-<div data-sap-ui-component data-name="my.component2"></div>
+<div data-sap-ui-component data-name="my.component" data-id="container"></div>
+<div data-sap-ui-component data-name="my.component2" data-id="container"></div>
 ```
 
 But where does the actual instantiation come from? By now we only know where and roughly why our website is placed into the body of our HTML.
