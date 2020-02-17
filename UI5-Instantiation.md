@@ -27,7 +27,7 @@ But where did that go? I just generated my application with it's basic scaffoldi
 
 Thats where the '_bootstrap_' in our index.html and the '_Component.js_' file comes into play. The application was generated as a component. Imagine that each UI5 application, even standalone applications can be created as components themselves. In other words, websites that could be embedded by other websites or the SAP Fiori-Launchpad.
 
-### Bootstrap Example #1 - Component with onInit
+### Bootstrap Example #1 - Component declared in onInit
 ```javascript
 <script 
     id="sap-ui-bootstrap"
@@ -41,7 +41,7 @@ Thats where the '_bootstrap_' in our index.html and the '_Component.js_' file co
 ```
 
 
-### Bootstrap Example #2 - Component declarative in HTML
+### Bootstrap Example #2 - Component declared in HTML
 
 ```html
 <!--For simplicity's sake I removed some attributes and tags from the UI5-Bootstrap and the HTML strcuture-->
