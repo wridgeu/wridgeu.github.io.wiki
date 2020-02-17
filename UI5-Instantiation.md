@@ -25,7 +25,7 @@ It would be placed into the body of the your index.html file (via it's _id_) lik
 
 But where did that go? I just generated my application with it's basic scaffolding via the [Easy UI5 Generator](https://github.com/SAP/generator-easy-ui5) and I can't seem to find this instantiation. 
 
-Thats where bootstrap in our index.html and the Component.js file comes into play. The application was generated as a component. Imagine that each UI5 application, even standalone applications can be created as components themselves. In other words, websites that could be embedded by other websites or the SAP Fiori-Launchpad.
+Thats where the '_bootstrap_' in our index.html and the '_Component.js_' file comes into play. The application was generated as a component. Imagine that each UI5 application, even standalone applications can be created as components themselves. In other words, websites that could be embedded by other websites or the SAP Fiori-Launchpad.
 
 ### Bootstrap Example #1 - Component with onInit
 ```javascript
