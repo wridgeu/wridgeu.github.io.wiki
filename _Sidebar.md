@@ -19,5 +19,5 @@
   * [Components](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Components)
   * [Credits](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Credits-UI5-Extensibility)
 * [UI5 WebSockets](https://github.com/SAPMarco/SAPMarco.github.io/wiki/UI5-WebSockets)
-* [SCP & CF](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Cloud-Foundry-SCP)
+* [SCP & CF](https://github.com/SAPMarco/SAPMarco.github.io/wiki/CF-SCP)
   * [HTML5 Application Repository](https://github.com/SAPMarco/SAPMarco.github.io/wiki/HTML5-Application-Repository)
