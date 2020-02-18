@@ -1,6 +1,6 @@
 # Overview
 
-Some documentation from the UI5Con BE, showing some slides from [Marius Obert](https://twitter.com/IObert_).
+Some documentation from the UI5Con BE 2020, showing some slides from [Marius Obert](https://twitter.com/IObert_).
 
 ## The Old Approach (MTA)
 
