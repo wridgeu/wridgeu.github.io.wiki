@@ -34,7 +34,7 @@ Our folder structure could look like this:
 
 ## Creating the XMLComposite-UI
 
-As already mentioned the UI of the XMLComposite Control is declared within the "__someCompositeControlName.control.xml__"-file. Quite simple, just already known XML, except for those bindings we can see "__{$this>property}__". In fact we bind our control attributes to properties defined within our actual control implementation API (metadata).
+As already mentioned the UI of the XMLComposite Control is declared within the "__someCompositeControlName.control.xml__"-file. Quite simple, just already known XML, except for those bindings we can see `{$this>property}`. In fact we bind our control attributes to properties defined within our actual control implementation API (metadata).
 
 ```XML
 <core:FragmentDefinition 
@@ -51,7 +51,7 @@ As already mentioned the UI of the XMLComposite Control is declared within the "
 
 ## Implementing the XMLComposite-Control
 
-By now this should look quite familiar to us. It's a basic class inheritance. We inherit from _"[sap/ui/core/XMLComposite](https://sapui5.hana.ondemand.com/#/api/sap.ui.core.XMLComposite)"_ and add our own API (metadata) with it's properties and events. Here we can see the properties previously used within our XMLComposite-UI e.g. "__{$this>value}__". 
+By now this should look quite familiar to us. It's a basic class inheritance. We inherit from _"[sap/ui/core/XMLComposite](https://sapui5.hana.ondemand.com/#/api/sap.ui.core.XMLComposite)"_ and add our own API (metadata) with it's properties and events. Here we can see the properties previously used within our XMLComposite-UI e.g. `{$this>value}`. 
 
 Remember: We have no renderer function here as our fragment takes care of the presentation.
 
@@ -94,7 +94,7 @@ sap.ui.define([
 
 ### Use the control
 
-__Note__: The 'onPress'-method is being implemented in our View-Controller.
+__Note__: The `onPress`-method is being implemented in our View-Controller.
 
 ```XML
 <xmlComposite:someControlName label="LabelText" value="someValue" compositeControlEvent="onPress" />
