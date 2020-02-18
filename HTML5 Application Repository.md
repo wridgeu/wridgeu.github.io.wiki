@@ -4,13 +4,13 @@ Some documentation from the UI5Con BE, showing some slides from [Marius Obert](h
 
 ## The Old Approach (MTA)
 
-[[images/oldapproach1]]
+[[images/oldapproach1.jpg]]
 
-[[images/oldapproach2]]
+[[images/oldapproach2.jpg]]
 
-[[images/oldapproach3]]
+[[images/oldapproach3.jpg]]
 
-[[images/oldapproach4]]
+[[images/oldapproach4.jpg]]
 
 
 ## The New Approach (HTML5 Application Repository)
