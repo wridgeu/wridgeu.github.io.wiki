@@ -80,7 +80,7 @@ sap.ui.define([
 ```
 ### Handling an Event in our Control
 
-As seen in the "Control Extension Scaffold"-snippet we can also attach an event listener to already existing events of parent controls and implement the handler ourselves, the specific example would be 'attachValueHelpRequest'.
+As seen in the "Control Extension Scaffold"-snippet we can also attach an event listener to already existing events of parent controls and implement the handler ourselves, the specific example would be `.attachValueHelpRequest`.
 
 ```javascript
 init: function() {
@@ -97,9 +97,9 @@ onValueHelpRequest: function(oEvent) {
 
 ### Firing an Event
 
-In the following example we're firing our event in two different ways. Either by calling the _.fireEvent_ or the generated _.fireOurEventNameHere_ method. When an event is fired, it usually has some parameters which it passes along.
+In the following example we're firing our event in two different ways. Either by calling the `.fireEvent` or the generated `.fireOurEventNameHere` method. When an event is fired, it usually has some parameters which it passes along.
 
-We can react on those fired events within our XML-View. One prominent example for this would be _"onPress(myMethod)"_ where we implement 'myMethod' within our respective View-Controller to implement something whenever the onPress-Event is fired from the control in use.
+We can react on those fired events within our XML-View. One prominent example for this would be `onPress(myMethod)` where we implement 'myMethod' within our respective View-Controller to implement something whenever the onPress-Event is fired from the control in use.
 
 ```javascript
 //control api definition

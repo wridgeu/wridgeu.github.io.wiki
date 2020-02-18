@@ -13,11 +13,11 @@ Where does the [__sap.ui.base.Object__](https://sapui5.hana.ondemand.com/#/api/s
 
 [[images/baseclasses.png]]
 
-### The ```.this``` keyword in JS
+### The `.this` keyword in JS
 
-The 'this'-keyword within the class or the class constructor refers to the object itself. Somewhat like 'me->' does in ABAP. But be careful, the 'this'-keyword means more than that in JS. 
+The `this`-keyword within the class or the class constructor refers to the object itself. Somewhat like `me->` does in ABAP. But be careful, the `this`-keyword means more than that in JS. 
 
-A short but helpful explanation of what the 'this'-keyword is (or can be):
+A short but helpful explanation of what the `this`-keyword is (or can be):
 * ["The object that is executing the current function"](https://youtu.be/gvicrj31JOM?t=24)
 
 ### Private methods in UI5

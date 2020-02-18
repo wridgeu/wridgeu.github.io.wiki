@@ -41,10 +41,10 @@ Usage of the singleton within the UI5 project:
 services.getInstance();
 ```
 
-The function _setPerson_ will create an object of the Person class. We can access all properties of the singleton instance as follows:
+The function `setPerson` will create an object of the Person class. We can access all properties of the singleton instance as follows:
 
 ```javascript
 services.getInstance().person
 ```
 
-The function _newSkill_ will add a skill to the Person object and the function _getInitialSkill_ will create an empty Skill object.
+The function `newSkill` will add a skill to the Person object and the function `getInitialSkill` will create an empty Skill object.

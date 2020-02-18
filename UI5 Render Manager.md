@@ -40,7 +40,7 @@ __Rendered in HTML__
 
 [[images/CustomControl_oRM_Neu.png]]
 
-Rendered with small adjustment to _.openStart_ method, following a hint in the UI5 Documentation about optimization of the renderer. Here, instead of giving the entire element as second parameter we just hand over the Id where we can add our own suffix.
+Rendered with small adjustment to `.openStart` method, following a hint in the UI5 Documentation about optimization of the renderer. Here, instead of giving the entire element as second parameter we just hand over the Id where we can add our own suffix.
 
 ```javascript
 oRM.openStart("div", oCustomControl.getId()+"-suffix")
