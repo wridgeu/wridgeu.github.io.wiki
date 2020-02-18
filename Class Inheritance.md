@@ -29,10 +29,12 @@ We do this like so:
 
 To learn more about the JavaScript keywords: .bind, .call and .apply [head over to this article](https://www.taniarascia.com/this-bind-call-apply-javascript/).
 
-* `.bind` - permanent binding of the `this` context to a function/method
-* `.call` / `.apply` - one time execution of a function/method with bound `this` context
-* `.call` (__c__) - __c__ omma separated transfer of arguments like `.call(this, args)`   
-* `.apply` (__a__) - __a__ rray separated transfer of arguments like `.apply(this, [args]`
+Keyword | Description
+--------| ------------
+`.bind` | permanent binding of the `this` context to a function/method
+`.call` & `.apply` | one time execution of a function/method with bound `this` context
+`.call` | (__c__) - __c__ omma separated transfer of arguments like `.call(this, args, ...)`   
+`.apply`| (__a__) - __a__ rray separated transfer of arguments like `.apply(this, [args, args]`
 
 ## Child Class
 ```javascript
