@@ -14,3 +14,4 @@ Components are a bit more 'complicated' especially when it comes to splitting yo
   * [Slides](https://www.ui5conbe2020.pannisoft.be/#/1)
 * [Extensibility of SAP Fiori Apps](https://blogs.sap.com/2014/02/20/extensibility-of-sap-fiori-apps/)
   * [UI5 Components and Extensibility for Starters](https://blogs.sap.com/2014/08/18/ui5-components-and-extensibility-starters/)
+* [ Routing in Nested Components, UI5 Documentation](https://sapui5.hana.ondemand.com/#/topic/fb19f501b16e4e4991eb6a017770945b)
