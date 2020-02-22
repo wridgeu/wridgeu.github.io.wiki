@@ -2,6 +2,8 @@
 
 [[images/everyui5appisacomponent.png]]
 
+## Components vs Controls
+
 [[images/componentsvscontrols.png]]
 
 Components are a bit more complicated. When it comes to splitting your app into multiple components and making them work together via routing. Luckily there have been new examples coming up since UI5 version 1.72. Since I do not cover components in my _playground_ application, I'll list a few examples, together with some 'research'-material:
