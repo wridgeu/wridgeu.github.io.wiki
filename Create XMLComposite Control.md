@@ -1,5 +1,7 @@
 # Introduction
 
+"Composite controls are controls that combine multiple controls together to form a new reusable control. For example, a simple composite control could consist of both a Label control and a TextBox control." -[Basic Introduction](https://www.codeproject.com/Articles/667191/Composite-Controls)
+
 An XMLComposite-Control is basically like a custom control without the renderer. Instead of manually taking care of how to render the control we can create a fragment and assign a controller to it and use it within our Views just like any other control.
 
 The two main parts of an XML-Composite Control are:
