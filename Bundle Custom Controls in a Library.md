@@ -1,5 +1,7 @@
 # Introduction
 
+There is a lot of information about creating libraries. Sadly not many are really "up-to-date" therefore you kind of have to work your way through everything and figure out what works best for you. Since I do not cover a custom library in my _playground_ application, I'll list a few examples together with some info-material at the end of this page.
+
 ## Basic File Structure
 
 This diagram depicts the complete folder structure of a library named "some.lib" containing one control named "SomeControl" (so the full control name is "some.lib.SomeControl") - [from Docs](https://github.com/SAP/openui5/blob/master/docs/controllibraries.md).
@@ -51,23 +53,22 @@ some.lib/
 
 Credits to [Flexso Digital](https://www.slideshare.net/ThomasNelissen/develop-custom-sapui5-libraries-using-sap-web-ide).
 
-### Get Started
+### 1.
 [[images/createlib1.png]]
 
-### File Structure
+### 2.
 [[images/createlib2.png]]
 
-### Library.js File
+### 3.
 [[images/createlib3.png]]
 
-### Manifest.json File
+### 4.
 [[images/createlib4.png]]
 
-### Consume a Library
+### 5.
 [[images/createlib5.png]]
 
-## More Information
-There is a lot of information about creating those libraries. Sadly none of them is really "up-to-date" therefore you kind of have to work your way through everything and figure out what works best for you. Since I do not cover a custom library in my _playground_ application, I'll list a few examples together with some info-material:
+# Credits:
 
 * [Grunt-Tasks for UI5, Important Task: 'Preload'](https://github.com/SAP/grunt-openui5)
 * [Developing Content for UI5 - control-libraries](https://github.com/SAP/openui5/blob/master/docs/controllibraries.md)
