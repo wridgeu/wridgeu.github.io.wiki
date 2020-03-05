@@ -23,7 +23,9 @@ If you ever come across a JavaScript View and don't really know what that view w
 
 [[images/viewTypeExample.png]]
 
-### XML View
+### View in XML
+
+This is the example XML declaration for creating the View you see above.
 
 ```XML
 <core:View xmlns:core="sap.ui.core" xmlns="sap.m">
@@ -42,7 +44,9 @@ If you ever come across a JavaScript View and don't really know what that view w
  </core:View>
 ```
 
-### JavaScript View
+### View in JavaScript
+
+This is the example JavaScript for creating the View you see above.
 
 ```javascript
 sap.ui.jsview("some.nameSpace.Page", {
