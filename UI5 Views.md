@@ -28,8 +28,12 @@ If you ever come across a JavaScript View and don't really know what that view w
 This is the example XML declaration for creating the View you see above.
 
 ```XML
-<core:View xmlns:core="sap.ui.core" xmlns="sap.m">
-     <App>
+ <mvc:View controllerName="com.mrb.myUI5App.controller.MainView"
+	displayBlock="true"
+	xmlns="sap.m"
+	xmlns:mvc="sap.ui.core.mvc">
+	<App id="idAppControl">
+        <!--Title can be bound to i18n-->
         <Page title="Greetings">
             <Text text="Hello World" />
             <footer>
@@ -40,8 +44,8 @@ This is the example XML declaration for creating the View you see above.
                 </Bar>
             </footer>
         </Page>
-    </App>
- </core:View>
+	</App>
+</mvc:View> 
 ```
 
 ### View in JavaScript
@@ -51,27 +55,37 @@ This is the example JavaScript for creating the View you see above.
 _Note_: there are no intermediate variables declared that hold the different controls, as it is  common in many examples. This is to reduce unnecessary verbosity.
 
 ```javascript
-sap.ui.jsview("some.nameSpace.Page", {
-    createContent: function(oController) {
-        return new sap.m.App({
-            pages: [
-                new sap.m.Page({
-                    title: "Greetings",
-                    content: [
-                        new sap.m.Text({
-                            text: "Hello World"
-                        })
-                    ],
-                    footer: new sap.m.Bar({
-                        contentRight: new sap.m.Button({
-                            text: "Edit"
-                        })
-                    })
-                })
-            ]
-        });
-    }
-})
+sap.ui.define([
+	"sap/ui/core/mvc/JSView"
+], function (JSView) {
+	"use strict";
+	sap.ui.jsview("com.mrb.myUI5App.view.MainView", {
+        /*Has reference to the view-controller*/
+		getControllerName: function () {
+			return "com.mrb.myUI5App.controller.MainView";
+		},
+        /*Title property can be bound to i18n*/
+		createContent: function (oController) {
+			return new sap.m.App(this.createId("idAppControl"), {
+				pages: [
+					new sap.m.Page({
+						title: "Greetings",
+						content: [
+							new sap.m.Text({
+								text: "Hello World"
+							})
+						],
+						footer: new sap.m.Bar({
+							contentRight: new sap.m.Button({
+								text: "Edit"
+							})
+						})
+					})
+				]
+			});
+		}
+	});
+});
 ```
 
 # Conclusion
