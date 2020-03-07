@@ -61,7 +61,7 @@ renderer: {
         oRM.openStart("div", oControl);
         oRM.class("someCSSClassHere");
         oRM.openEnd();
-        oRM.renderControl(oControl.getAggregation("_label", CustomControl)); 
+        oRM.renderControl(oControl.getAggregation("_label", CustomControl));
         oRM.close("div");
 	}
 }
