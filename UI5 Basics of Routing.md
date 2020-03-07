@@ -121,6 +121,11 @@ __Home-View__
 * Initialize the router exactly once
 * Initialize the router in the component
 
+# Example Application
+
+The repository is [here](https://github.com/SAPMarco/UI5-navigation-and-routing).
+
 # Credits
 
 You can find more in the [UI5-Documentation](https://sapui5.hana.ondemand.com/#/topic/cf3c57c89ef0491793d1ce327ab4f9b2).
+
