@@ -112,3 +112,5 @@ http://<someHost>:<Port>/index.html#/somethingInvalidAfterTheHash
 ## Conventions
 * Always configure the bypassed property and a corresponding target
 * Use the sap.m.MessagePage control to display routing related error messages
+* Implement a global onNavBack handler for back navigation in your app
+* Query the history (Browser History-API) and go to the home page if there is no history available for the current app
