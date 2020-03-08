@@ -76,4 +76,8 @@ All the properties of the object can be used within the view. It is possible to 
 <Input value="{person>/fullname}"  editable="false"></Input>
 ```
 
+## Note
+
+When using class inheritance when working with view-controllers you most likely create a so called 'BaseController' that implements basic (often used) functionality which other view-controllers can inherit from. The 'BaseController' is an abstract controller which won't be instantiated by a view. The methods declared and implemented within the 'BaseController' can be directly used within XML-views that have their respective controllers inherit from the 'BaseController'.
+
 ### [Example project for inheritance on Plnkr (forked from Wouter)](http://next.plnkr.co/plunk/mBEk9uBfJxRvRUxGAc2I)
