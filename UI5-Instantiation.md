@@ -63,9 +63,9 @@ Thats where the '_bootstrap_' in our index.html and the '_Component.js_' file co
 </body>
 ```
 
-What we see here (example #2) is an (on startup of the application instantiated) component which was directly declared within the div-Tag of our HTML (with custom attributes __'data-*'__). The bootstrap attribute `data-sap-ui-oninit="module:sap/ui/core/ComponentSupport"` is used to enable this feature called "[declarative component support](https://sapui5.hana.ondemand.com/#/topic/82a0fcecc3cb427c91469bc537ebdddf.html)" which allows us to place our component directly into HTML.
+What we see here (example #2) is a (on startup of the application instantiated) component which was directly declared within the div-Tag of our HTML (with custom attributes __'data-*'__). The bootstrap attribute `data-sap-ui-oninit="module:sap/ui/core/ComponentSupport"` is used to enable this feature called "[declarative component support](https://sapui5.hana.ondemand.com/#/topic/82a0fcecc3cb427c91469bc537ebdddf.html)" which allows us to place our component directly into HTML.
 
-Click [here](https://sapui5.hana.ondemand.com/#/topic/91f2d03b6f4d1014b6dd926db0e91070) or [here](https://blogs.sap.com/2018/12/18/ui5ers-buzz-41-best-practices-for-async-loading-in-ui5/) for more information to the bootstrap attributes.
+Click [here](https://sapui5.hana.ondemand.com/#/topic/91f2d03b6f4d1014b6dd926db0e91070) or [here](https://blogs.sap.com/2018/12/18/ui5ers-buzz-41-best-practices-for-async-loading-in-ui5/) for more information about the bootstrap attributes.
 
 Our div here is quite similar to the ones in the respective [UI5 Documentation](https://sapui5.hana.ondemand.com/#/topic/82a0fcecc3cb427c91469bc537ebdddf.html):
 
@@ -133,3 +133,18 @@ createContent : function(){
 ```
 
 Now, instead of seeing our empty base application with it's title and theme, we would just have a label displaying some text.
+
+### Additional Information for the oninit-attribute
+
+The `data-sap-ui-oninit`-attribute can also be used to invoke custom .js-files before executing the actual component instantiation. To do that, replace the the `sap/ui/core/ComponentSupport` with the namespace and the name of the project (to make sure we get the right file) and then add the desired javascript file.
+```html
+<script
+data-sap-ui-oninit="module:someNamespace/ProjectName/JavaScriptFile">
+</script>
+```
+
+To ensure that the application will initiate itself as before (with the ComponentSupport) we just have to require the ComponentSupport from within our custom .js-file.
+```js
+//require the ComponentSupport
+sap.ui.require(["sap/ui/core/ComponentSupport"]);
+``` 
