@@ -28,7 +28,7 @@ The `ui5.yaml` is the configuration file for the UI5 tooling and is necessary in
 
 [[images/UI5Config.png]]
 
-You can even use the UI5 tooling in order to run the build application (usually within a `dist` folder) locally. Therefore you just copy the `ui5.yaml` file and rename it to `ui5-dist.yaml` and add the following configuration within the renamed yaml file.
+You can even use the UI5 tooling in order to run the "build" application (usually build into a folder named `dist`) locally. Therefore you just copy the `ui5.yaml` file and rename it to `ui5-dist.yaml` and add the following configuration within the renamed yaml file.
 
 ```yaml
 resources:
