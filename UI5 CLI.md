@@ -70,7 +70,7 @@ Configuration for the `tsconfig.json` file:
 }
 ```
 
-Example:
+### Example:
 
 [[images/ui5typescriptcodecompletion.png]]
 
