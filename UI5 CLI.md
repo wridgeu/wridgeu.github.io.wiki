@@ -30,6 +30,8 @@ There is an entire ecosystem out there that can help you develop, test and deplo
 
 ## Tooling Project Types
 
+The project types are configured within the `ui5.yaml` file.  
+
 [[images/ui5YamlProjectTypes.png]]
 
 ## Tooling Configuration
