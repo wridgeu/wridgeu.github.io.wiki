@@ -11,7 +11,9 @@ In order to work with UI5 like you'd normally work with most of the other JS-fra
 There is an entire ecosystem out there that can help you develop, test and deploy UI5 applications.
 
 * [UI5-Ecosystem Showcase](https://petermuessig.github.io/ui5-ecosystem-showcase/) - [Github](https://github.com/petermuessig/ui5-ecosystem-showcase)
-* [SAPUI5 to ABAP Deployer](http://yelcho.github.io/sapui5-deployer/) - [Github](https://github.com/Yelcho/sapui5-deployer)
+* [UI5 to ABAP Deployer](http://yelcho.github.io/sapui5-deployer/) - [Github](https://github.com/Yelcho/sapui5-deployer)
+* [UI5 Scaffolding Generator](https://github.com/SAP/generator-easy-ui5)
+* [UI5 App Template Generator](https://preview.npmjs.com/package/@sapui5/generator-sapui5-templates)
 * [Official UI5 Tooling Documentation](https://sap.github.io/ui5-tooling/)
 
 ## Tooling Architecture
