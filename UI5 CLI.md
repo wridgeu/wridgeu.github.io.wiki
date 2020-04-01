@@ -2,7 +2,7 @@
 
 In order to work with UI5 like you'd normally work with most of the other JS-frameworks out there (e.g. React, Angular or Vue), SAP introduced the open source UI5 tooling which is capsulated in a [CLI-based](https://de.wikipedia.org/wiki/CLI) tool that helps in developing UI5 application locally. Though I say 'locally' here, the tooling is very open and extensible and can be used in any IDE for example: SAP Web IDE, SAP Business Application Studio or Visual Studio Code.
 
-### Here is a module overview of the UI5-CLI (tooling):
+### Module Overview of the UI5-CLI (tooling):
 
 [[images/ui5ModuleOverviewCLI.png]]
 
