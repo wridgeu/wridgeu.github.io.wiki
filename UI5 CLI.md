@@ -1,6 +1,10 @@
 # Introduction
 
-In order to work with UI5 like you'd normally work with most of the other JS-frameworks out there (e.g. React, Angular or Vue), SAP introduced the open source UI5 tooling which is a CLI-based tool that helps in developing UI5 application locally. Though I say 'locally' here, the tooling is very open and extensible and can be used in any IDE for example: SAP Web IDE, SAP Business Application Studio or Visual Studio Code.
+In order to work with UI5 like you'd normally work with most of the other JS-frameworks out there (e.g. React, Angular or Vue), SAP introduced the open source UI5 tooling which is capsulated in a [CLI-based](https://de.wikipedia.org/wiki/CLI) tool that helps in developing UI5 application locally. Though I say 'locally' here, the tooling is very open and extensible and can be used in any IDE for example: SAP Web IDE, SAP Business Application Studio or Visual Studio Code.
+
+### Here is a module overview of the UI5-CLI (tooling):
+
+[[images/ui5ModuleOverviewCLI.png]]
 
 ## The Ecosystem
 
@@ -15,6 +19,10 @@ There is an entire ecosystem out there that can help you develop, test and deplo
 [[images/ArchitectureOverviewUI5Tooling.jpg]]
 
 ## Tooling Extensibility
+
+* [Custom Tasks](https://sap.github.io/ui5-tooling/pages/extensibility/CustomTasks/)
+* [Custom Server Middleware](https://sap.github.io/ui5-tooling/pages/extensibility/CustomServerMiddleware/)
+* [Project Shims](https://sap.github.io/ui5-tooling/pages/extensibility/ProjectShims/)
 
 [[images/ui5CLIExtensibility.png]]
 
@@ -35,7 +43,9 @@ resources:
   configuration:
     paths:
       webapp: dist
-``` 
+```
+
+More about the [UI5 Tooling Configuration here](https://sap.github.io/ui5-tooling/pages/Configuration/).
 
 ## UI5 Code Completion
 
@@ -62,4 +72,7 @@ Example:
 
 # Credits
 
-The pictures were taken from the SAP Community Call "The UI5 Tooling – a modern CLI-based development experience" on 01.04.2020, hosted by [Peter Muessig](https://twitter.com/pmuessig).
+* The pictures were taken from the SAP Community Call "The UI5 Tooling – a modern CLI-based development experience" on 01.04.2020, hosted by [Peter Muessig](https://twitter.com/pmuessig).
+* [UI5 Tooling](https://sap.github.io/ui5-tooling/)
+* [UI5 Tooling on Github](https://github.com/SAP/ui5-tooling/)
+* [UI5 CLI](https://sap.github.io/ui5-tooling/pages/CLI/)
