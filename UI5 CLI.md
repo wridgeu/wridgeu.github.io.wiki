@@ -1,0 +1,65 @@
+# Introduction
+
+In order to work with UI5 like you'd normally work with most of the other JS-frameworks out there (e.g. React, Angular or Vue), SAP introduced the open source UI5 tooling which is a CLI-based tool that helps in developing UI5 application locally. Though I say 'locally' here, the tooling is very open and extensible and can be used in any IDE for example: SAP Web IDE, SAP Business Application Studio or Visual Studio Code.
+
+## The Ecosystem
+
+There is an entire ecosystem out there that can help you develop, test and deploy UI5 applications.
+
+* [UI5-Ecosystem Showcase](https://petermuessig.github.io/ui5-ecosystem-showcase/) - [Github](https://github.com/petermuessig/ui5-ecosystem-showcase)
+* [SAPUI5 to ABAP Deployer](http://yelcho.github.io/sapui5-deployer/) - [Github](https://github.com/Yelcho/sapui5-deployer)
+* [Official UI5 Tooling Documentation](https://sap.github.io/ui5-tooling/)
+
+## Tooling Architecture
+
+[[images/ArchitectureOverviewUI5Tooling.jpg]]
+
+## Tooling Extensibility
+
+[[images/ui5CLIExtensibility.png]]
+
+## Tooling Project Types
+
+[[images/ui5YamlProjectTypes.png]]
+
+## Tooling Configuration
+
+The `ui5.yaml` is the configuration file for the UI5 tooling and is necessary in order to work with the CLI. In here there are several different options and settings which you can configure. Be it custom tasks, middlewares or (new with CLI 2.0) the UI5 dependencies.
+
+[[images/UI5Config.png]]
+
+You can even use the UI5 tooling in order to run the build application (usually within a `dist` folder) locally. Therefore you just copy the `ui5.yaml` file and rename it to `ui5-dist.yaml` and add the following configuration within the renamed yaml file.
+
+```yaml
+resources:
+  configuration:
+    paths:
+      webapp: dist
+``` 
+
+## UI5 Code Completion
+
+Currently there is no 'real' code completion on UI5 for IDEs, but there is a nice workaround for that. You use the typescript npm package of UI5 to get code completion. 
+
+Typescript NPM Package: `@openui5/ts-types`
+
+Configuration for the `tsconfig.json` file:
+```json
+{
+    "compilerOptions": {
+        "module": "none",
+        "noEmit": true,
+        "checkJs": true,
+        "allowJs": true,
+        "types": ["@openui5/ts-types"]
+    }
+}
+```
+
+Example:
+
+[[images/ui5typescriptcodecompletion.png]]
+
+# Credits
+
+The pictures were taken from the SAP Community Call "The UI5 Tooling – a modern CLI-based development experience" on 01.04.2020, hosted by [Peter Muessig](https://twitter.com/pmuessig).
