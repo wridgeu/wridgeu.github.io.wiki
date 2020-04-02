@@ -55,6 +55,50 @@ After having added the configuration within the `ui5-dist.yaml` file, you run th
 ui5 <command> --config /path/to/ui5-dist.yaml
 ``` 
 
+### UI5 CLI 2.0 Dependencies Configuration
+
+You no longer add OpenUI5 or SAPUI5 libraries via npm and the respective `package.json` file. Instead you add them via the UI5 CLI. This way the UI5 tooling takes care of loading the dependencies in the background when using commands like `serve` or when e.g. building a self-contained application, leaving your `package.json` a little bit emptier. DevDependencies like the `UI5-Middleware-Livereload` for example, still need to be included within the `package.json` file as well as the `ui5` node within this file in order for the CLI to 'know' that this dependency exists.
+
+To make use of dependency declaration via the UI5 CLI and the corresponding `ui5.yaml` you have to specify it's `specVersion` to `2.0`.
+
+```yaml
+specVersion: '2.0'
+metadata:
+  name: <projectNameHere>
+type: application
+```
+
+Before adding the library dependencies the tooling has to know what framework we're using. SAP added two new commands to the CLI to make it easier for us: `use` and `add`. 
+
+Add framework with version `1.76.0`:
+
+```sh
+ui5 use OpenUI5@1.76
+```
+
+Add a few dependencies:
+
+```sh
+ui5 add sap.m sap.ui.core sap.ui.layout themelib_sap_fiori_3
+```
+
+Result:
+
+```yaml
+specVersion: '2.0'
+metadata:
+  name: <projectNameHere>
+type: application
+framework:
+  name: OpenUI5
+  version: "1.76.0"
+  libraries:
+    - name: sap.m
+    - name: sap.ui.core
+    - name: sap.ui.layout
+    - name: themelib_sap_fiori_3
+```
+
 More about the [UI5 Tooling Configuration here](https://sap.github.io/ui5-tooling/pages/Configuration/).
 
 ## UI5 Code Completion
@@ -79,6 +123,10 @@ Configuration for the `tsconfig.json` file:
 ### Example:
 
 [[images/ui5typescriptcodecompletion.png]]
+
+# Disclaimer
+
+Although the SAPUI5 libraries are now generally available via [NPM](https://www.npmjs.com/~sapnaas), due to the license they're distributed under, their usage remains limited/restricted to UI5 applications that will be deployed on SAP Systems only.
 
 # Credits
 
