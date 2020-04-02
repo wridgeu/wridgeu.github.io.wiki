@@ -40,7 +40,7 @@ The `ui5.yaml` is the configuration file for the UI5 tooling and is necessary in
 
 [[images/UI5Config.png]]
 
-You can even use the UI5 tooling in order to run the "build" application (usually build into a folder named `dist`) locally. Therefore you just copy the `ui5.yaml` file and rename it to `ui5-dist.yaml` and add the following configuration within the renamed yaml file.
+You can even use the UI5 tooling in order to run the built application (usually build into a folder named `dist`) locally. Therefore you just copy the `ui5.yaml` file and rename it to `ui5-dist.yaml` and add the following configuration within the renamed yaml file.
 
 ```yaml
 resources:
@@ -48,6 +48,12 @@ resources:
     paths:
       webapp: dist
 ```
+
+After having added the configuration within the `ui5-dist.yaml` file, you run the CLI with the `--config` flag to change the path to the newly created .yaml file. Without the `--config` flag, the UI5 tooling would always look for standard configuration file (`ui5.yaml`). 
+
+```sh
+ui5 <command> --config /path/to/ui5-dist.yaml
+``` 
 
 More about the [UI5 Tooling Configuration here](https://sap.github.io/ui5-tooling/pages/Configuration/).
 
