@@ -55,7 +55,7 @@ After having added the configuration within the `ui5-dist.yaml` file, you run th
 ui5 <command> --config /path/to/ui5-dist.yaml
 ``` 
 
-### UI5 CLI 2.0 Dependencies Configuration
+### UI5 CLI 2.0 Dependency Configuration
 
 You no longer add OpenUI5 or SAPUI5 libraries via npm and the respective `package.json` file. Instead you add them via the UI5 CLI. This way the UI5 tooling takes care of loading the dependencies in the background when using commands like `serve` or when e.g. building a self-contained application, leaving your `package.json` a little bit emptier. DevDependencies like the `UI5-Middleware-Livereload` for example, still need to be included within the `package.json` file as well as the `ui5` node within this file in order for the CLI to 'know' that this dependency exists.
 
