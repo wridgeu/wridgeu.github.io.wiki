@@ -135,6 +135,7 @@ Although the SAPUI5 libraries are now generally available via [NPM](https://www.
 # Credits
 
 * The pictures were taken from the SAP Community Call "The UI5 Tooling – a modern CLI-based development experience" on 01.04.2020, hosted by [Peter Muessig](https://twitter.com/pmuessig).
+* [Community Call on YT](https://www.youtube.com/watch?v=v6ImEbZRRlg&list=PLpQebylHrdh5XQts8bKoMUKexpun_YPvU)
 * [UI5 Tooling](https://sap.github.io/ui5-tooling/)
 * [UI5 Tooling on Github](https://github.com/SAP/ui5-tooling/)
 * [UI5 CLI](https://sap.github.io/ui5-tooling/pages/CLI/)
