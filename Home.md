@@ -3,7 +3,7 @@
 
 This is a 'learning' wiki. I just want to write down a few things that I've learned or found useful during development. Although I obviously won't document everything that I know or have learned because that is quite possibly way too much effort.
 
-I also want to use this wiki as anchor point for myself to comeback to and maybe even share some knowledge to coworkers without sharing 100 links to different blog posts.
+I also want to use this wiki as anchor point for myself to comeback to and maybe even share some knowledge to coworkers without sharing X amount of links to different blog posts.
 
 ### Hint
 
