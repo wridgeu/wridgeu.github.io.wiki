@@ -18,6 +18,8 @@ Classical databases are usually row-oriented whereas SAP HANA databases save dat
 
 [[images/hanacolumnarstorage.png]]
 
+For more technical info check out: [SAP HANA Basics for Developers](https://www.youtube.com/watch?v=2_P6jcbFzeo).
+
 # Credits
 
 * [SAP Q & A about CF](https://wiki.scn.sap.com/wiki/display/SAPHCP/Cloud+Foundry+environment+within+SAP+Cloud+Platform%3A+FAQ)
