@@ -28,7 +28,7 @@ Turns out they're two different things. As XSA is the On-Premise runtime opposed
 
 This section should provide some overview on how spaces, organizations, authentication and authorization work.
 
-"XSUAA, SSO, JWT, IdP ..." these and many more are some of the acronyms related to [security](https://help.sap.com/viewer/65de2977205c403bbc107264b8eccf4b/Cloud/en-US/e129aa20c78c4a9fb379b9803b02e5f6.html) on SAP HANA XSA. 
+"XSUAA, SSO, JWT, IdP ..." these and many more are some of the acronyms related to [security](https://help.sap.com/viewer/65de2977205c403bbc107264b8eccf4b/Cloud/en-US/e129aa20c78c4a9fb379b9803b02e5f6.html), not only on SAP HANA XSA. 
 
 * [XSUAA](https://blogs.sap.com/2019/01/07/uaa-xsuaa-platform-uaa-cfuaa-what-is-it-all-about/): User Authentication and Authorization service
 * [SSO](https://en.wikipedia.org/wiki/Single_sign-on): Single Sign On
