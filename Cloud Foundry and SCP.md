@@ -4,7 +4,7 @@
 
 Cloud Foundry is an open source, industry standard Platforms as a Service (PaaS) technology for developing and deploying cloud applications in both private and public cloud environments. It is designed to run on a variety of Infrastructure as a Service (IaaS), such as Amazon Web Services, OpenStack, Google Cloud Platform and Microsoft Azure. It enables developers to use different programming languages, runtimes and data / backing services. SAP is a founding Platinum level member of the Cloud Foundry Foundation, which oversees the development of Cloud Foundry Software and ecosystem.
 
-## How does CF fit to the strategy of SCP?
+### How does CF fit to the strategy of SCP?
 
 [SAP Cloud Platform](https://help.sap.com/viewer/65de2977205c403bbc107264b8eccf4b/Cloud/en-US) has adopted the open source Cloud Foundry technology being a certified Cloud Foundry platform, allowing customers and partners to leverage community innovations in a simple and integrated manner.
 
