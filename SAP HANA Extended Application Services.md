@@ -14,7 +14,9 @@ SAP HANA includes it's own repository for content life-cycle management for all 
 
 ### XSA / CF?
 
-I was confused for a while. Why does XSA exist? Is XSA the same as when we just use the SCP (and with it Cloud Foundry)? Turns out they're two different things. As XSA is the On-Premise Runtime while in the cloud we have Cloud Foundry environments as our direct runtime. 
+I was confused for a while. Why does XSA exist? Is XSA the same as when we just use the SCP (and with it Cloud Foundry)? 
+
+Turns out they're two different things. As XSA is the On-Premise runtime opposed to Cloud Foundry environments as our direct runtime in the cloud.
 
 The following picture shows a great comparison between On-Premise(left) and the Cloud(right).
 
