@@ -4,6 +4,8 @@ SAP HANA Extended Application Services (or, just XS for short) is a key aspect o
 
 SAP HANA includes it's own repository for content life-cycle management for all kinds of development artifacts and objects. The scope of applications that can be built using XS is quite open and reaches from a lightweight small web-based applications to complex enterprise applications.
 
+Nowadays you differentiate between XSC and XSA where the "C" stands for "Classic" and the "A" for "Advanced". As you can imagine XSC is the predecessor of the newer XSA.
+
 ## Basic Approach Overview
 
 [[images/hanaxsoverview.png]]
@@ -24,7 +26,7 @@ The following picture shows a great comparison between On-Premise(left) and the 
 
 # Security Overview
 
-"XSUAA, SSO, JWT, IDP, Orgs, Spaces" ... these and many more are some of the acronyms related to [security](https://help.sap.com/viewer/65de2977205c403bbc107264b8eccf4b/Cloud/en-US/e129aa20c78c4a9fb379b9803b02e5f6.html) on SAP HANA XSA.
+"XSUAA, SSO, JWT, IDP, Orgs., Spaces" ... these and many more are some of the acronyms related to [security](https://help.sap.com/viewer/65de2977205c403bbc107264b8eccf4b/Cloud/en-US/e129aa20c78c4a9fb379b9803b02e5f6.html) on SAP HANA XSA.
 
 * [XSUAA](https://blogs.sap.com/2019/01/07/uaa-xsuaa-platform-uaa-cfuaa-what-is-it-all-about/): User Authentication and Authorization service
 * SSO: Single Sign On
