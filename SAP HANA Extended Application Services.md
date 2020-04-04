@@ -6,6 +6,16 @@ SAP HANA includes it's own repository for content life-cycle management for all 
 
 Nowadays you differentiate between XSC and XSA where the "C" stands for "Classic" and the "A" for "Advanced". As you can imagine XSC is the predecessor of the newer XSA.
 
+### XSA / CF?
+
+I was confused for a while. Is XSA the same as when we use the SAP Cloud Platform (and with it Cloud Foundry)? 
+
+Turns out they're two different things. As XSA is the On-Premise runtime opposed to Cloud Foundry environments as runtime in the cloud.
+
+*The following picture shows a comparison between On-Premise(left) and the Cloud(right)*.
+
+[[images/hanaxsaonpremisecf.png]]
+
 ## Basic Approach Overview
 
 [[images/hanaxsoverview.png]]
@@ -14,19 +24,9 @@ Nowadays you differentiate between XSC and XSA where the "C" stands for "Classic
 
 [[images/xsaarchitecture.png]]
 
-### XSA / CF?
-
-I was confused for a while. Why does XSA exist? Is XSA the same as when we just use the SCP (and with it Cloud Foundry)? 
-
-Turns out they're two different things. As XSA is the On-Premise runtime opposed to Cloud Foundry environments as our direct runtime in the cloud.
-
-*The following picture shows a comparison between On-Premise(left) and the Cloud(right)*.
-
-[[images/hanaxsaonpremisecf.png]]
-
 # Security Overview
 
-"XSUAA, SSO, JWT, IDP, Orgs., Spaces" ... these and many more are some of the acronyms related to [security](https://help.sap.com/viewer/65de2977205c403bbc107264b8eccf4b/Cloud/en-US/e129aa20c78c4a9fb379b9803b02e5f6.html) on SAP HANA XSA.
+"XSUAA, SSO, JWT, IDP, Orgs., Spaces" ... these and many more are some of the acronyms related to [security](https://help.sap.com/viewer/65de2977205c403bbc107264b8eccf4b/Cloud/en-US/e129aa20c78c4a9fb379b9803b02e5f6.html) on SAP HANA XSA. This section should provide some overview on how spaces, organizations, authentication and authorization work.
 
 * [XSUAA](https://blogs.sap.com/2019/01/07/uaa-xsuaa-platform-uaa-cfuaa-what-is-it-all-about/): User Authentication and Authorization service
 * SSO: Single Sign On
@@ -62,3 +62,5 @@ There is a lot ground to cover which I definitely can't just simply summarize in
 * [XSA For Not So Dummies #3](https://blogs.sap.com/2017/09/22/xs-advanced-for-not-so-dummies-pt-3-microservices/)
 * [Developer Tutorial](https://developers.sap.com/tutorials/cp-connectivity-consume-odata-service-approuter.html)
 * [General Availability of XS Adv. Programming Model](https://blogs.sap.com/2017/05/16/general-availability-of-the-xs-advanced-programming-model-with-cloud-foundry-on-sap-cloud-platform/)
+* [SAP HANA XSA Administration Guide](https://help.sap.com/viewer/6b94445c94ae495c83a19646e7c3fd56/2.0.02/en-US/5fb6e7a65b1d447fabeebd3d5051cf32.html)
+* [SAP HANA XSA ADministration Guide #1](https://help.sap.com/viewer/6b94445c94ae495c83a19646e7c3fd56/2.0.02/en-US/f9aba40d6c4c4ae48cce461db4d42d88.html)
