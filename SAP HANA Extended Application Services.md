@@ -20,7 +20,7 @@ I was confused for a while. Why does XSA exist? Is XSA the same as when we just 
 
 Turns out they're two different things. As XSA is the On-Premise runtime opposed to Cloud Foundry environments as our direct runtime in the cloud.
 
-The following picture shows a great comparison between On-Premise(left) and the Cloud(right).
+*The following picture shows a great comparison between On-Premise(left) and the Cloud(right)*.
 
 [[images/hanaxsaonpremisecf.png]]
 
