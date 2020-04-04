@@ -12,6 +12,14 @@ SAP HANA includes it's own repository for content life-cycle management for all 
 
 [[images/xsaarchitecture.png]]
 
+### XSA / CF?
+
+I was confused for a while. Why does XSA exist? Is XSA the same as when we just use the SCP (and with it Cloud Foundry)? Turns out they're two different things. As XSA is the On-Premise Runtime while in the cloud we have Cloud Foundry environments as our direct runtime. 
+
+The following picture shows a great comparison between On-Premise(left) and the Cloud(right).
+
+[[images/hanaxsaonpremisecf.png]]
+
 # Security Overview
 
 "XSUAA, SSO, JWT, IDP, Orgs, Spaces" ... these and many more are some of the acronyms related to [security](https://help.sap.com/viewer/65de2977205c403bbc107264b8eccf4b/Cloud/en-US/e129aa20c78c4a9fb379b9803b02e5f6.html) on SAP HANA XSA.
@@ -23,9 +31,17 @@ SAP HANA includes it's own repository for content life-cycle management for all 
 
 ## Architectural Overview
 
+### Spaces / Organizations
+
 [[images/hanaxsasecurity2.png]]
 
+### Authentication & Authorization
+
 [[images/hanaxsasecurity1.png]]
+
+Not related to the above picture, another depiction of authentication/authorization in a sequence diagram.
+
+[[images/hanaxsaauthentication.png]]
 
 [[images/hanaxsasecurity.png]]
 
@@ -37,3 +53,8 @@ There is a lot ground to cover which I definitely can't just simply summarize in
 * [SAP HANA Extended Application Services](https://blogs.sap.com/2012/11/29/sap-hana-extended-application-services/)
 * [SAP HANA Platform](https://help.sap.com/viewer/product/SAP_HANA_PLATFORM/2.0.04/en-US)
 * [openSAP Course](https://open.sap.com/courses/hana7)
+* [XSA For Not So Dummies #1](https://blogs.sap.com/2017/09/04/xs-advanced-for-not-so-dummies/)
+* [XSA For Not So Dummies #2](https://blogs.sap.com/2017/09/05/xs-advanced-for-not-so-dummies-pt-2-multi-target-applications/)
+* [XSA For Not So Dummies #3](https://blogs.sap.com/2017/09/22/xs-advanced-for-not-so-dummies-pt-3-microservices/)
+* [Developer Tutorial](https://developers.sap.com/tutorials/cp-connectivity-consume-odata-service-approuter.html)
+* [General Availability of XS Adv. Programming Model](https://blogs.sap.com/2017/05/16/general-availability-of-the-xs-advanced-programming-model-with-cloud-foundry-on-sap-cloud-platform/)
