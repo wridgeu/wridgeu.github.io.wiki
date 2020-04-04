@@ -16,7 +16,13 @@ Classical databases are usually row-oriented whereas SAP HANA databases save dat
 
 ### Row-Oriented vs Column-Oriented
 
+Row-Oriented vs Column-Oriented
+
 [[images/hanacolumnarstorage.png]]
+
+Disk Based DB vs HANA (simplified)
+
+[[images/saphana.png]]
 
 For more technical info check out: [SAP HANA Basics for Developers](https://www.youtube.com/watch?v=2_P6jcbFzeo).
 
@@ -27,3 +33,4 @@ For more technical info check out: [SAP HANA Basics for Developers](https://www.
 * [Cloud Foundry](https://www.cloudfoundry.org/)
 * [Cloud Application Programming](https://cap.cloud.sap/docs/)
 * [In Memory Database](https://www.slideshare.net/SAPTechnology/inmemory-database-platform-for-big-data)
+* [3 Reasons for HANA](https://ankaa-pmo.com/3-reasons-businesses-run-on-sap-hana/)
