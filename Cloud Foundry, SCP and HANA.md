@@ -1,5 +1,21 @@
 # Introduction
 
+## What is SAP Cloud Platform
+
+SAP Cloud Platform (SCP) is a platform-as-a-service (PaaS) product that provides development and runtime environments.
+
+### Environments: NEO vs CF
+
+The SAP Cloud Platform supports three different environments. 
+
+* Cloud Foundry
+* Neo
+* ABAP (more on that [here...](https://blogs.sap.com/2018/09/04/sap-cloud-platform-abap-environment/))
+
+The following picture briefly describes the differences between CF and NEO.
+
+[[images/scpenvironments.png]]
+
 ## What is Cloud Foundry?
 
 Cloud Foundry is an open source, industry standard Platforms as a Service (PaaS) technology for developing and deploying cloud applications in both private and public cloud environments. It is designed to run on a variety of Infrastructure as a Service (IaaS), such as Amazon Web Services, OpenStack, Google Cloud Platform and Microsoft Azure. It enables developers to use different programming languages, runtimes and data / backing services. SAP is a founding Platinum level member of the Cloud Foundry Foundation, which oversees the development of Cloud Foundry Software and ecosystem.
@@ -34,3 +50,5 @@ For more technical info check out: [SAP HANA Basics for Developers](https://www.
 * [Cloud Application Programming](https://cap.cloud.sap/docs/)
 * [In Memory Database](https://www.slideshare.net/SAPTechnology/inmemory-database-platform-for-big-data)
 * [3 Reasons for HANA](https://ankaa-pmo.com/3-reasons-businesses-run-on-sap-hana/)
+* [SAP Cloud Platform Environments](https://blogs.sap.com/2019/02/24/sap-cloud-platform-environment-cloud-foundry-vs-neo/)
+* [SAP SCP Tutorial](https://medium.com/@fsp_bgd/integrating-sap-commerce-cloud-hybris-with-sap-crm-erp-via-scpi-step-by-step-tutorial-part-2162f223931d)
