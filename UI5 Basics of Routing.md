@@ -123,35 +123,29 @@ __Home-View__
 </mvc:View>
 ```
 
-## Routing Conventions
-
-* Configure the router in the manifest.json descriptor file
-* Initialize the router exactly once
-* Initialize the router in the component
-
 # Route Patterns
 
 Whenever a hash is added to a URL, the router checks whether there is a route with a matching pattern. The _first_ matching route is taken and the corresponding target view is called (order of definition matters). The data provided with the hash is passed on to the target.
 
-You can use the following kinds of patterns:
+## You can use the following kinds of patterns:
 
-* Hard-coded pattern:
+* __Hard-coded pattern:__
 
     The pattern matches the hash exactly. For example, when a pattern is defined as `product/settings`, this pattern matches only if the hash is `product/settings` and no data is passed on to the events of the route.
 
-* Route with mandatory parameter:
+* __Route with mandatory parameter:__
 
     You can define mandatory parameters for the pattern by placing the parameter in curly brackets `{parameter ID}`.
 
     For example, if you define the pattern `product/{id}`, the hashes `product/5` and `product/3` (where `3` and `5` are product IDs) match the pattern. The matched event handler gets `5` or `3` passed on with the key id in its arguments. But hash `product/` does not match the pattern because the mandatory parameter is missing.
 
-* Route with optional parameter:
+* __Route with optional parameter:__
 
     You can define optional parameters for the pattern by placing the parameter between colons `:parameter ID:`.
 
     For example, if you define a pattern `product/{id}/detail/:detailId:`, the `detailId` parameter is optional, whereas `id` is mandatory. Both hashes `product/5/detail` and `product/3/detail/2` match the pattern.
 
-* Route with query parameter:
+* __Route with query parameter:__
 
     The query parameter allows you to pass on queries with any parameter. A query parameter starts with `?`, and you can either define it as mandatory `product{?query}` or optional `product:?query:`.
 
@@ -172,13 +166,20 @@ You can use the following kinds of patterns:
     Example from the `.navTo` method of the `sap.ui.core.routing.Router` [documentation](https://sapui5.hana.ondemand.com/#/api/sap.ui.core.routing.Router%23methods/navTo).
 
 
-* "rest as string" parameter:
+* __"rest as string" parameter:__
 
-A parameter that ends with an asterisk `*` is called a "rest as string" parameter. Such a parameter matches as much as possible. It can be combined with the syntax of mandatory or optional parameters.
+    A parameter that ends with an asterisk `*` is called a "rest as string" parameter. Such a parameter matches as much as possible. It can be combined with the syntax of mandatory or optional parameters.
 
-For example, a `pattern product/{id}/:detail*:` defines a mandatory parameter with the name `id` and an optional "rest as string" parameter with the name `detail`. It matches `product/5/3` and `product/5/detail/3/foo`. The event handler gets `3` or `detail/3/foo` passed on with the key detail in its arguments.
+    For example, a `pattern product/{id}/:detail*:` defines a mandatory parameter with the name `id` and an optional "rest as string" parameter with the name `detail`. It matches `product/5/3` and `product/5/detail/3/foo`. The event handler gets `3` or `detail/3/foo` passed on with the key detail in its arguments.
 
 * __Note:__ SAPUI5 uses Crossroads.js for parsing the hash and the Hasher framework for manipulating the hash.
+
+
+## Routing Conventions
+
+* Configure the router in the manifest.json descriptor file
+* Initialize the router exactly once
+* Initialize the router in the component
 
 # Example Application
 
