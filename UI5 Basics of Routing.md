@@ -180,8 +180,6 @@ For example, a `pattern product/{id}/:detail*:` defines a mandatory parameter wi
 
 * __Note:__ SAPUI5 uses Crossroads.js for parsing the hash and the Hasher framework for manipulating the hash.
 
-
-
 # Example Application
 
 The repository is [here](https://github.com/SAPMarco/UI5-navigation-and-routing).
