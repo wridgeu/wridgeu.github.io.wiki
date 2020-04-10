@@ -127,7 +127,7 @@ __Home-View__
 
 Whenever a hash is added to a URL, the router checks whether there is a route with a matching pattern. The _first_ matching route is taken and the corresponding target view is called (order of definition matters). The data provided with the hash is passed on to the target.
 
-## You can use the following kinds of patterns:
+## Different kinds of patterns:
 
 * __Hard-coded pattern:__
 
