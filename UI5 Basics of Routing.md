@@ -1,6 +1,10 @@
 # Introduction
 
-Single-page applications based on SAPUI5 can use a so-called “router” to dispatch hash-based URLs to one or more views of the app. Therefore, the router needs to know how to address and show the views. In SAPUI5, we can simply add a routing section to our existing `sap.ui5` section in the descriptor file to configure the router. 
+Single-page applications based on SAPUI5 can use a so-called “router” to dispatch hash-based URLs to one or more views of the app. Therefore, the router needs to know how to address and show the views. In SAPUI5, we can simply add a routing section to our existing `sap.ui5` section in the descriptor file (`manifest.json`) to configure the router. 
+
+## Routing Overview
+
+[[images/routingandnavigationpatternmatchingoverview.png]]
 
 ## Example App Structure
 
@@ -37,9 +41,13 @@ __routes__
 
 Each route defines a name, a pattern, and one or more targets to navigate to when the route has been hit. The pattern is basically the hash part of the URL that matches the route. The sequence of the routes is important because only the first matched route is used by the router. In our case, we have an empty pattern to match the empty hash. The name property allows you to choose a unique route name that helps you to navigate a specific route or to determine the matched route in one of the matched handlers (we'll explain that in a later step). The target property references one or more targets from the section below that will be displayed when the route has been matched.
 
+* __TLDR:__ You use routes to notify your application that the hash has changed to a certain value. For each route, you define the pattern that can be used in the app implementation.
+
 __targets__
 
 A target defines the view that is displayed. It is associated with one or more routes or it can be displayed manually from within the app. Whenever a target is displayed, the corresponding view is loaded and added to the aggregation configured with the _controlAggregation_ option of the control. This option is configured using _controlId_. Each target has a unique key (home). The viewName defines which view shall be loaded. In our little example, the absolute view path to be loaded for our home target is determined by the default "viewPath": "someNamespace.projectName.view" and "viewName": "Home". This leads to "someNamespace.projectName.view.Home". The viewLevel is especially relevant for flip and slide transitions. It helps the router to determine the direction of the transition from one page to another. (This will also be explained later.) A target can be assigned to a route, but it's not necessary. Targets can be displayed directly in the app without hitting a route.
+
+* __TLDR:__ With targets, you define where a view is loaded and where the view is shown on the UI. By referring to one or multiple targets in a route's definition, you can load and show the views once the route's pattern matches the current hash.
 
 ## Example manifest.json configuration
 
@@ -121,11 +129,72 @@ __Home-View__
 * Initialize the router exactly once
 * Initialize the router in the component
 
+# Route Patterns
+
+Whenever a hash is added to a URL, the router checks whether there is a route with a matching pattern. The _first_ matching route is taken and the corresponding target view is called (order of definition matters). The data provided with the hash is passed on to the target.
+
+You can use the following kinds of patterns:
+
+* Hard-coded pattern:
+
+    The pattern matches the hash exactly. For example, when a pattern is defined as `product/settings`, this pattern matches only if the hash is `product/settings` and no data is passed on to the events of the route.
+
+* Route with mandatory parameter:
+
+    You can define mandatory parameters for the pattern by placing the parameter in curly brackets `{parameter ID}`.
+
+    For example, if you define the pattern `product/{id}`, the hashes `product/5` and `product/3` (where `3` and `5` are product IDs) match the pattern. The matched event handler gets `5` or `3` passed on with the key id in its arguments. But hash `product/` does not match the pattern because the mandatory parameter is missing.
+
+* Route with optional parameter:
+
+    You can define optional parameters for the pattern by placing the parameter between colons `:parameter ID:`.
+
+    For example, if you define a pattern `product/{id}/detail/:detailId:`, the `detailId` parameter is optional, whereas `id` is mandatory. Both hashes `product/5/detail` and `product/3/detail/2` match the pattern.
+
+* Route with query parameter:
+
+    The query parameter allows you to pass on queries with any parameter. A query parameter starts with `?`, and you can either define it as mandatory `product{?query}` or optional `product:?query:`.
+
+    The matched value will be converted into an object saved with the parameter name as the key when passed to the event handler.
+
+    _Route:_ {parameterName1}/:parameterName2:/{?queryParameterName}
+
+    ```json
+    {
+        parameterName1: "parameterValue1",
+        parameterName2: "parameterValue2",
+        "?queryParameterName": {
+            queryParameterName1: "queryParameterValue1"
+        }
+    }
+    ```
+
+    Example from the `.navTo` method of the `sap.ui.core.routing.Router` [documentation](https://sapui5.hana.ondemand.com/#/api/sap.ui.core.routing.Router%23methods/navTo).
+
+
+* "rest as string" parameter:
+
+A parameter that ends with an asterisk `*` is called a "rest as string" parameter. Such a parameter matches as much as possible. It can be combined with the syntax of mandatory or optional parameters.
+
+For example, a `pattern product/{id}/:detail*:` defines a mandatory parameter with the name `id` and an optional "rest as string" parameter with the name `detail`. It matches `product/5/3` and `product/5/detail/3/foo`. The event handler gets `3` or `detail/3/foo` passed on with the key detail in its arguments.
+
+* __Note:__ SAPUI5 uses Crossroads.js for parsing the hash and the Hasher framework for manipulating the hash.
+
+
+
 # Example Application
 
 The repository is [here](https://github.com/SAPMarco/UI5-navigation-and-routing).
 
 # Credits
 
-You can find more in the [UI5-Documentation](https://sapui5.hana.ondemand.com/#/topic/cf3c57c89ef0491793d1ce327ab4f9b2).
+* [UI5-Documentation](https://sapui5.hana.ondemand.com/#/topic/cf3c57c89ef0491793d1ce327ab4f9b2)
+* [Initializing the Router](https://help.sap.com/doc/saphelp_uiaddon20/2.05/en-US/ac/db6cd408ec4b9eb5e1fe45e607abdd/content.htm?loaded_from_frameset=true)
+* [Routing Configuration](https://help.sap.com/doc/saphelp_uiaddon20/2.05/en-US/90/2313063d6f45aeaa3388cc4c13c34e/content.htm?loaded_from_frameset=true)
+* [UI5 Routing & Navigation Walkthrough (Step 9)](https://sapui5.hana.ondemand.com/#/topic/b8561ff6f4c34c85a91ed06d20814cd3)
+* [UI5 Routing & Navigation Walkthrough (Step 7)](https://sapui5.hana.ondemand.com/1.36.6/docs/guide/f96d2522a5ca4382a274ae3c6d002ca0.html)
+* [UI5 Routing and Navigation Documentation](https://help.sap.com/doc/saphelp_uiaddon20/2.05/en-US/3d/18f20bd2294228acb6910d8e8a5fb5/frameset.htm)
+* [UI5 Walkthrough (Step 32)](https://sapui5.hana.ondemand.com/1.32.18/docs/guide/2366345a94f64ec1a80f9d9ce50a59ef.html)
+* [Working with multiple Targets](https://help.sap.com/doc/saphelp_uiaddon20/2.05/en-US/2c/5c84d207d246bc9f733f29df1ff892/content.htm?loaded_from_frameset=true)
+* [Working with Nested Components](https://help.sap.com/doc/saphelp_uiaddon20/2.05/en-US/2c/66fb3eb775426087401117cfa6a94e/content.htm?loaded_from_frameset=true)
 
