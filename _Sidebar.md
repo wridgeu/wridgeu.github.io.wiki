@@ -26,4 +26,5 @@
 * [SCP/CF & HANA](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Cloud-Foundry,-SCP-and-HANA)
   * [SAP App Router](https://github.com/SAPMarco/SAPMarco.github.io/wiki/SAP-App-Router)
   * [SAP HANA XS](https://github.com/SAPMarco/SAPMarco.github.io/wiki/SAP-HANA-Extended-Application-Services)
+  * [SAP CAP](https://github.com/SAPMarco/SAPMarco.github.io/wiki/SAP-CAP)
   * [HTML5 Application Repository](https://github.com/SAPMarco/SAPMarco.github.io/wiki/HTML5-Application-Repository)
