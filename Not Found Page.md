@@ -63,9 +63,11 @@ To let our router know, that we have a fallback view we have to add the `bypasse
 
 For this implementation we're using a 'BaseController' in order to benefit from the DRY principle (don't repeat yourself!). 
 
-* __Note:__ Our base controller is an abstract controller that will not be instantiated in any view. Therefore, the naming convention `*.controller.js` does not apply, and we can just call the file BaseController.js. By not using the naming convention `*.controller.js` we can even prevent any usage in views.
+* __Note:__ 
+    Our base controller is an abstract controller that will not be instantiated in any view. Therefore, the naming convention `*.controller.js` does not apply, and we can just call the file BaseController.js. By not using the naming convention `*.controller.js` we can even prevent any usage in views.
 
-* __Note:__ We have the method `onNavBack` implemented within our BaseController and therefore don't need to call it within our NotFound-View-Controller as long as this Controller inherits and extends from the BaseController, leaving us with less repetitive work. And making it possible to just declaratively use the `onNavBack`-Method within our XML-View. 
+* __Note:__ 
+    We have the method `onNavBack` implemented within our BaseController and therefore don't need to call it within our NotFound-View-Controller as long as this Controller inherits and extends from the BaseController, leaving us with less repetitive work. And making it possible to just declaratively use the `onNavBack`-Method within our XML-View. 
 
 ```javascript
 sap.ui.define([

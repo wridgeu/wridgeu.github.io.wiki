@@ -1,10 +1,11 @@
 # Simple Binding
 
-To reference model data in a view , you can use the simple binding syntax `{/path/to/data}`:
+To reference model data in a view , you can use the simple binding syntax `{/path/to/data}` or `{>/path/to/data}` or `{modelName>/path/to/data}`:
 
 ```XML
 <Input value="{/firstName}"/>
 ```
+
 You can add other properties like formatters or data types:
 
 Data type:
