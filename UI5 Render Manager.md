@@ -1,5 +1,5 @@
 
-## About the UI5 Render Manager
+# About the UI5 Render Manager
 
 More information about the UI5 render manager can be found [here ...](
 https://sapui5.hana.ondemand.com/#/api/sap.ui.core.RenderManager)
@@ -66,3 +66,19 @@ renderer: {
 	}
 }
 ```
+
+## Side by Side comparison
+
+A detailed explanation about the old and new rendering API of the UI5 framework can be found [here](https://blogs.sap.com/2020/04/20/ui5ers-buzz-52-the-rendering-evolution-semantic-rendering-and-css-variables/).
+
+[[images/sidebysiderenderengine2.png]]
+
+### Co-Existance of old and new API
+
+The following picture illustrates a control tree with V2 renderers (new API) and the V1 renderers (old API). While a change of the state of a control using a V2 renderer (dashed border and colored background) only invalidates and updates the DOM of the control, a change to the state of a control using a V1 renderer will also re-render all child controls regardless whether they support DOM patching or not.
+
+[[images/coexistancerenderengine.png]]
+
+# Credits
+
+* [UI5ers Buzz #52](https://blogs.sap.com/2020/04/20/ui5ers-buzz-52-the-rendering-evolution-semantic-rendering-and-css-variables/)
