@@ -82,3 +82,4 @@ The following picture illustrates a control tree with V2 renderers (new API) and
 # Credits
 
 * [UI5ers Buzz #52](https://blogs.sap.com/2020/04/20/ui5ers-buzz-52-the-rendering-evolution-semantic-rendering-and-css-variables/)
+* [Rendering Evolution in UI5](https://www.youtube.com/watch?v=gNYQO3F6M2E)
