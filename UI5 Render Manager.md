@@ -69,7 +69,7 @@ renderer: {
 
 ## Side by Side comparison
 
-A detailed explanation about the old and new rendering API of the UI5 framework can be found [here](https://blogs.sap.com/2020/04/20/ui5ers-buzz-52-the-rendering-evolution-semantic-rendering-and-css-variables/).
+A detailed explanation about the old and new rendering API of the UI5 framework as well as other examples for a custom control using it, can be found [here](https://blogs.sap.com/2020/04/20/ui5ers-buzz-52-the-rendering-evolution-semantic-rendering-and-css-variables/).
 
 [[images/sidebysiderenderengine2.png]]
 
