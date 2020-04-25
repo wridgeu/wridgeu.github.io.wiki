@@ -13,6 +13,10 @@
 ### Core Concepts
 [[images/capcoreconcept.png]]
 
+### Design Principles
+
+[[images/CAPDesignPrinciples.png]]
+
 # Credits
 
 * [CAP Homepage](https://cap.cloud.sap/docs/)

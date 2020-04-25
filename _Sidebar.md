@@ -27,4 +27,5 @@
   * [SAP App Router](https://github.com/SAPMarco/SAPMarco.github.io/wiki/SAP-App-Router)
   * [SAP HANA XS](https://github.com/SAPMarco/SAPMarco.github.io/wiki/SAP-HANA-Extended-Application-Services)
   * [SAP CAP](https://github.com/SAPMarco/SAPMarco.github.io/wiki/SAP-CAP)
+      * [CDS](https://github.com/SAPMarco/SAPMarco.github.io/wiki/CDS)
   * [HTML5 Application Repository](https://github.com/SAPMarco/SAPMarco.github.io/wiki/HTML5-Application-Repository)
