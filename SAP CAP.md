@@ -10,12 +10,12 @@
 ### In-Depth Overview
 [[images/CAPOverview.png]]
 
-### Core Concepts
-[[images/capcoreconcept.png]]
-
 ### Design Principles
 
 [[images/CAPDesignPrinciples.png]]
+
+### Core Concepts
+[[images/capcoreconcept.png]]
 
 # Credits
 
