@@ -24,11 +24,11 @@ This is a collection of several slides from one of the openSAP courses, regardin
 
 ### Associations
 
-[images/cdlassociations.png]
+[[images/cdlassociations.png]]
 
 ### Aspects
 
-[[images/cdlaspects.png]]
+[[images/cldaspects.png]]
 
 ### Types
 
