@@ -4,6 +4,8 @@ This is a collection of several slides from one of the openSAP courses, regardin
 
 # Overview
 
+[[images/cdsoverview.png]]
+
 ## What is CDS?
 
 * CDS stands for Core Data Services
