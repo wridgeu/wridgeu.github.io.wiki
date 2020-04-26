@@ -4,14 +4,13 @@ This is a collection of several slides from one of the openSAP courses, regardin
 
 # Overview
 
-[[images/cdsoverview.png]]
-
 ## What is CDS?
 
 * CDS stands for Core Data Services
 * It is a set of [domain-specific languages](https://cap.cloud.sap/docs/cds/)
 * The backbone of the SAP Cloud Application Programming Model
 
+[[images/cdsoverview.png]]
 [[images/whatiscds.png]]
 
 ## Definition Language (CDL)
