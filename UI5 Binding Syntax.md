@@ -74,27 +74,6 @@ Basically it's like telling the Tree-Control where to look for Data (create X-It
     </CustomTreeItem>
 </Tree>
 ```
-
-# Defining a Binding Path
-
-## Overview
-
-## Resource Model
-
-More about  the [Resource Model here.](https://sapui5.hana.ondemand.com/1.36.6/docs/guide/f05c6f2cf18241cbbb2b126989108765.html)
-
-## JSON Model
-
-More about  the [JSON Model here.](https://sapui5.hana.ondemand.com/1.36.6/docs/guide/d52e364907f94a3caeb4f5e5ad0cf302.html)
-
-## XML Model
-
-More about the [XML Model here.](https://sapui5.hana.ondemand.com/1.36.6/docs/guide/b8a2c24356c443228f7819d45697a2b8.html)
-
-## OData Model
-
-More about the [Odata Model here.](https://sapui5.hana.ondemand.com/1.36.6/docs/guide/6c47b2b39db9404582994070ec3d57a2.html)
-
 ### Credits
 
 * [UI5 Documentation](https://openui5.hana.ondemand.com/topic/e2e6f4127fe4450ab3cf1339c42ee832)
@@ -107,4 +86,3 @@ More about the [Odata Model here.](https://sapui5.hana.ondemand.com/1.36.6/docs/
 * [Property Binding](https://sapui5.hana.ondemand.com/1.32.9/docs/guide/91f0652b6f4d1014b6dd926db0e91070.html)
 * [Aggregation Binding](https://sapui5.hana.ondemand.com/1.32.9/docs/guide/91f057786f4d1014b6dd926db0e91070.html)
 * [Element Binding](https://sapui5.hana.ondemand.com/1.32.9/docs/guide/91f05e8b6f4d1014b6dd926db0e91070.html)
-* [Defining a Binding Path](https://sapui5.hana.ondemand.com/1.36.6/docs/guide/91f0ed206f4d1014b6dd926db0e91070.html)
