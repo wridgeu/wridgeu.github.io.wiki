@@ -156,10 +156,10 @@ Whenever a hash is added to a URL, the router checks whether there is a route wi
 
     ```json
     {
-        parameterName1: "parameterValue1",
-        parameterName2: "parameterValue2",
+        "parameterName1": "parameterValue1",
+        "parameterName2": "parameterValue2",
         "?queryParameterName": {
-            queryParameterName1: "queryParameterValue1"
+            "queryParameterName1": "queryParameterValue1"
         }
     }
     ```
