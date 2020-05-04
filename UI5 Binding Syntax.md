@@ -74,7 +74,7 @@ Basically it's like telling the Tree-Control where to look for Data (create X-It
     </CustomTreeItem>
 </Tree>
 ```
-### Credits
+# Credits
 
 * [UI5 Documentation](https://openui5.hana.ondemand.com/topic/e2e6f4127fe4450ab3cf1339c42ee832)
 * [sap.ui.base.ManagedObject.bindObject](https://openui5.hana.ondemand.com/api/sap.ui.base.ManagedObject#methods/bindObject)

@@ -73,7 +73,8 @@ return Controller.extend("some.Namespace.controller.Main", {
 });
 ```
 
-### Credits
+# Credits
+
 Credits for the information above go to the UI5 and ABAP documentation. As well as the blog posts from [Horst Keller](https://people.sap.com/horst.keller) and [Masoud Aghadavoodi Jolfaei](https://people.sap.com/masoud.aghadavoodijolfaei)
 
 Links: 

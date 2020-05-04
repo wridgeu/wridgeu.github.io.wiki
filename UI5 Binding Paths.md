@@ -16,6 +16,6 @@ More about the [XML Model here.](https://sapui5.hana.ondemand.com/1.36.6/docs/gu
 
 More about the [Odata Model here.](https://sapui5.hana.ondemand.com/1.36.6/docs/guide/6c47b2b39db9404582994070ec3d57a2.html)
 
-### Credits
+# Credits
 
 * [Defining a Binding Path](https://sapui5.hana.ondemand.com/1.36.6/docs/guide/91f0ed206f4d1014b6dd926db0e91070.html)

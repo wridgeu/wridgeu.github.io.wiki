@@ -1,5 +1,5 @@
 
-### Credits
+# Credits
 
 * [How to Extend a Standard Control](https://blogs.sap.com/2020/02/13/how-to-extend-a-standard-sapui5-control/#)
 * [UI5 Documentation on Custom Controls](https://help.sap.com/doc/saphelp_uiaddon20/2.05/en-US/d1/2d2ee6a5454d799358d425f9e7c4db/content.htm?no_cache=true)
