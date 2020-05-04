@@ -171,7 +171,7 @@ More about the [Odata Model here.](https://sapui5.hana.ondemand.com/1.36.6/docs/
 
 # Credits
 
-I really like the definition & explanation of the standard documentation thus I decided to 1:1 copy them. This gives myself a better and faster overview whenever I need it.
+I really like the definition & explanation of the standard documentation therefore I decided to 1:1 copy them. This gives myself a better and faster overview whenever I need it.
 
 * [Defining a Binding Path](https://sapui5.hana.ondemand.com/1.36.6/docs/guide/91f0ed206f4d1014b6dd926db0e91070.html)
 * [Stackoverflow](https://stackoverflow.com/questions/31283011/whats-the-usage-of-setbindingcontext-and-the-difference-from-element-binding)
