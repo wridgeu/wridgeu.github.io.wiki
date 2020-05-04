@@ -52,7 +52,7 @@ This is the example XML declaration for creating the View you see above.
 
 This is the example JavaScript for creating the View you see above.
 
-_Note_: there are no intermediate variables declared that hold the different controls, as it is  common in many examples. This is to reduce unnecessary verbosity.
+* __Note:__ There are no intermediate variables declared that hold the different controls, as it is  common in many examples. This is to reduce unnecessary verbosity.
 
 ```javascript
 sap.ui.define([

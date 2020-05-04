@@ -96,7 +96,8 @@ sap.ui.define([
 
 ### Use the control
 
-__Note__: The `onPress`-method is being implemented in our View-Controller.
+* __Note:__ 
+    The `onPress`-method is being implemented in our View-Controller.
 
 ```XML
 <xmlComposite:someControlName label="LabelText" value="someValue" compositeControlEvent="onPress" />
