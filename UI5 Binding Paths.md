@@ -61,6 +61,8 @@ More about  the [Resource Model here.](https://sapui5.hana.ondemand.com/1.36.6/d
 
 The JSON model has a simple binding path syntax, because it consists of named objects, such as properties, arrays, or nested objects.
 
+__Note:__ The correct JSON notation uses double quotes for the keys and string values.
+
 ```json
 {
     "company": {
@@ -173,10 +175,19 @@ More about the [Odata Model here.](https://sapui5.hana.ondemand.com/1.36.6/docs/
 
 I really like the definition & explanation of the standard documentation therefore I decided to 1:1 copy them. This gives myself a better and faster overview whenever I need it.
 
+* [Binding Paths](https://sapui5.hana.ondemand.com/#/topic/2888af49635949eca14fa326d04833b9)
+* [Binding Types](https://sapui5.hana.ondemand.com/#/topic/91f0d8ab6f4d1014b6dd926db0e91070)
 * [Defining a Binding Path](https://sapui5.hana.ondemand.com/1.36.6/docs/guide/91f0ed206f4d1014b6dd926db0e91070.html)
 * [Stackoverflow](https://stackoverflow.com/questions/31283011/whats-the-usage-of-setbindingcontext-and-the-difference-from-element-binding)
-* [OData Model v2](https://sapui5.hana.ondemand.com/#/api/sap.ui.model.odata.v2.ODataModel)
-* [OData Model v4](https://sapui5.hana.ondemand.com/#/api/sap.ui.model.odata.v4.ODataModel)
-* [JSON Model](https://sapui5.hana.ondemand.com/#/api/sap.ui.model.json.JSONModel)
-* [XML Model](https://sapui5.hana.ondemand.com/#/api/sap.ui.model.xml.XMLModel)
-* [Resource Model](https://sapui5.hana.ondemand.com/#/api/sap.ui.model.resource.ResourceModel)
+* [OData Model v2 - API](https://sapui5.hana.ondemand.com/#/api/sap.ui.model.odata.v2.ODataModel)
+* [OData Model v2 - Doc](https://sapui5.hana.ondemand.com/#/topic/6c47b2b39db9404582994070ec3d57a2.html#loio6c47b2b39db9404582994070ec3d57a2)
+* [OData Model v4 - API](https://sapui5.hana.ondemand.com/#/api/sap.ui.model.odata.v4.ODataModel)
+* [OData Model v4 - Doc](https://sapui5.hana.ondemand.com/#/topic/5de13cf4dd1f4a3480f7e2eaaee3f5b8)
+* [OData Model v4 - Spec](http://docs.oasis-open.org/odata/odata/v4.0/)
+* [JSON Model - API](https://sapui5.hana.ondemand.com/#/api/sap.ui.model.json.JSONModel)
+* [JSON Model - Doc](https://sapui5.hana.ondemand.com/#/topic/96804e3315ff440aa0a50fd290805116.html#loio96804e3315ff440aa0a50fd290805116)
+* [XML Model - API](https://sapui5.hana.ondemand.com/#/api/sap.ui.model.xml.XMLModel)
+* [XML Model - Doc](https://sapui5.hana.ondemand.com/#/topic/a53e71d85fae4d0887a8b58431197a27.html#loioa53e71d85fae4d0887a8b58431197a27)
+* [Resource Model - API](https://sapui5.hana.ondemand.com/#/api/sap.ui.model.resource.ResourceModel)
+* [Resource Model - Doc](https://sapui5.hana.ondemand.com/#/topic/91f122a36f4d1014b6dd926db0e91070.html#loio91f122a36f4d1014b6dd926db0e91070)
+* [Custom Model](https://sapui5.hana.ondemand.com/#/topic/91f1c7ef6f4d1014b6dd926db0e91070)

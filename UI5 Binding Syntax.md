@@ -37,11 +37,14 @@ If a control requires data from multiple different model properties, you use a p
 # Expression Binding (within XML Views)
 
 Expression binding is a simple way to calculate values directly in the view. For example, if you want to change the color of the price depending on whether it is above or below some threshold. With expression binding you don't have to declare a separate formatter:
+
 ```XML
 <ObjectStatus 
     state=="{= ${products>UnitPrice}  > ${/priceThreshold} ? 'Error' : Success' }"
 />
 ```
+
+More on it [here](https://sapui5.hana.ondemand.com/#/topic/daf6852a04b44d118963968a1239d2c0.html) or [here.](https://help.sap.com/doc/saphelp_uiaddon10/1.17/en-US/da/f6852a04b44d118963968a1239d2c0/content.htm?no_cache=true)
 
 # Property Metadata Binding for OData Services
 
@@ -76,7 +79,7 @@ Basically it's like telling the Tree-Control where to look for Data (create X-It
 ```
 # Credits
 
-* [UI5 Documentation](https://openui5.hana.ondemand.com/topic/e2e6f4127fe4450ab3cf1339c42ee832)
+* [UI5 Documentation - Binding Syntax](https://openui5.hana.ondemand.com/topic/e2e6f4127fe4450ab3cf1339c42ee832)
 * [sap.ui.base.ManagedObject.bindObject](https://openui5.hana.ondemand.com/api/sap.ui.base.ManagedObject#methods/bindObject)
 * [sap.ui.base.ManagedObject.bindContext](https://openui5.hana.ondemand.com/api/sap.ui.base.ManagedObject#methods/bindContext)
 * [sap.ui.base.ManagedObject.attachValidationSuccess](https://openui5.hana.ondemand.com/api/sap.ui.base.ManagedObject#methods/bindContext)
