@@ -63,23 +63,23 @@ The JSON model has a simple binding path syntax, because it consists of named ob
 
 ```json
 {
-    company: {
-        name: "Treefish Inc",
-        info: {
-            employees: 3,
+    "company": {
+        "name": "Treefish Inc",
+        "info": {
+            "employees": 3,
         },
-        contacts: [
+        "contacts": [
             {
-                name: "Barbara",
-                phone: "873"
+                "name": "Barbara",
+                "phone": "873"
             },
             {
-                name: "Gerry",
-                phone: "734"
+                "name": "Gerry",
+                "phone": "734"
             },
             {
-                name: "Susan",
-                phone: "275"
+                "name": "Susan",
+                "phone": "275"
             }
         ]
     }
