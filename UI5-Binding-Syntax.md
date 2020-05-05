@@ -87,5 +87,6 @@ Basically it's like telling the Tree-Control where to look for Data (create X-It
 * [JSONModel API](https://openui5.hana.ondemand.com/api/sap.ui.model.json.JSONModel)
 * [Model Binding](https://openui5.hana.ondemand.com/api/sap.ui.model.Binding)
 * [Property Binding](https://sapui5.hana.ondemand.com/1.32.9/docs/guide/91f0652b6f4d1014b6dd926db0e91070.html)
+* [Property Binding²](https://help.sap.com/doc/saphelp_uiaddon20/2.05/en-US/91/f0652b6f4d1014b6dd926db0e91070/content.htm?no_cache=true)
 * [Aggregation Binding](https://sapui5.hana.ondemand.com/1.32.9/docs/guide/91f057786f4d1014b6dd926db0e91070.html)
 * [Element Binding](https://sapui5.hana.ondemand.com/1.32.9/docs/guide/91f05e8b6f4d1014b6dd926db0e91070.html)
