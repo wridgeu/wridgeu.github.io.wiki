@@ -124,6 +124,19 @@ Configuration for the `tsconfig.json` file:
 }
 ```
 
+alternatively: `jsconfig.json` file:
+
+```json
+{
+    "typeAcquisition": {
+        "include": [
+            "@types/openui5"
+        ]
+    }
+}
+
+```
+
 ### Example:
 
 [[images/ui5typescriptcodecompletion.png]]
