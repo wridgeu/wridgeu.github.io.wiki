@@ -5,6 +5,8 @@ This is a 'learning' wiki. I just want to write down a few things that I've lear
 
 I also want to use this wiki as anchor point for myself to comeback to and maybe even share some knowledge to coworkers without sharing X amount of links to different blog posts.
 
+* [OpenUI5 Markdown Documentation](https://sap.github.io/openui5-docs/#/)
+
 * __Note:__
 
     For a general and better navigation, I highly recommend using the sidebar instead of directly clicking through the pages within the wiki itself.
