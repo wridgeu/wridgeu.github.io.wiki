@@ -155,7 +155,7 @@ text()
 @phone
 ```
 
-* __Note__
+* __Note:__
   
     In a similar JSON model you would use `/companies/company/locations` as binding path for the locations collection. In an XML model the respective collection binding path is: `/company/locations/location`.
 

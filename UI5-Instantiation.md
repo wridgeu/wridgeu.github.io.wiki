@@ -1,3 +1,13 @@
+## Overview of App Initialization
+
+When a user starts an app (in the SAP Fiori launchpad ( FLP ) or using an HTML page), several steps will be performed in the background.
+
+* Find the official documentation [here](https://sapui5.hana.ondemand.com/#/topic/d2f58695fce3476f92fdfc07c9e8f7c6).
+* Basic files of an app [here](https://sapui5.hana.ondemand.com/#/topic/28b59ca857044a7890a22aec8cf1fee9.html).
+  
+[[images/whathappensonappinit.png]]
+
+* __Note:__ When a user closes the app, the destroy function of the component is called. All models and the router are destroyed. The router will take care of destroying the views.
 
 ## Instantiating the App
 
@@ -147,4 +157,10 @@ To ensure that the application will initiate itself as before (with the Componen
 ```js
 //require the ComponentSupport
 sap.ui.require(["sap/ui/core/ComponentSupport"]);
-``` 
+```
+
+# Credits
+
+* [Initialization Process](https://sapui5.hana.ondemand.com/#/topic/91f2c9076f4d1014b6dd926db0e91070.html#loio91f2c9076f4d1014b6dd926db0e91070)
+* [Bootstrapping: Lodaing and Initializing](https://sapui5.hana.ondemand.com/#/topic/a04b0d10fb494d1cb722b9e341b584ba)
+* [What happens when the App is started?](https://sapui5.hana.ondemand.com/#/topic/d2f58695fce3476f92fdfc07c9e8f7c6)
