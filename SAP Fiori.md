@@ -38,6 +38,12 @@ More Information about possible deployment options:
 
 [[images/Fiori4.png]]
 
+## Decision Tree
+
+When to use what?
+
+[[images/Fiori5_WhenToUseWhat.png]]
+
 # Credits
 
 * [openSAP Fiori Course](https://open.sap.com/courses/fiori3)
