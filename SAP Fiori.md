@@ -12,6 +12,14 @@ Why is important to know about Fiori in the context of UI5?
 
 ## Technologies
 
+There are several ways to deploy SAP Fiori to your system landscape. The following screenshot shows SAP Fiori on standalone FES.
+
+More Information about possible deployment options:
+
+* [Deployment Recommendations for SAP Fiori](https://www.sap.com/documents/2018/10/5699044b-207d-0010-87a3-c30de2ffd8ff.html)
+* [SAP Fiori Deployment Options with SAP FES](https://blogs.sap.com/2019/10/25/sap-fiori-deployment-options-updates-with-sap-fes-6.0/)
+* [SAP Fiori Deployment Options and System Landscape Recommendations](https://www.sap.com/documents/2018/02/f0148939-f27c-0010-82c7-eda71af511fa.html)
+
 [[images/Fiori1.png]]
 
 ## Adaptation Tools
@@ -29,3 +37,6 @@ Why is important to know about Fiori in the context of UI5?
 # Credits
 
 * [openSAP Fiori Course](https://open.sap.com/courses/fiori3)
+* [Deployment Recommendations for SAP Fiori](https://www.sap.com/documents/2018/10/5699044b-207d-0010-87a3-c30de2ffd8ff.html)
+* [SAP Fiori Deployment Options with SAP FES](https://blogs.sap.com/2019/10/25/sap-fiori-deployment-options-updates-with-sap-fes-6.0/)
+* [SAP Fiori Deployment Options and System Landscape Recommendations](https://www.sap.com/documents/2018/02/f0148939-f27c-0010-82c7-eda71af511fa.html)
