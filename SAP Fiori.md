@@ -10,6 +10,10 @@ Why is important to know about Fiori in the context of UI5?
 
   * Fiori and UI5 are being used hand-in-hand as Fiori guides developers to building enterprise ready UX for applications and UI5 is one of the tools used by developers to fulfill such UX requirement and build those applications.
 
+## Design Principles
+
+[[images/Fiori5_Design_Principles.png]]
+
 ## Technologies
 
 There are several ways to deploy SAP Fiori to your system landscape. The following screenshot shows SAP Fiori on standalone FES.
