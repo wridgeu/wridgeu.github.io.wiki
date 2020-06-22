@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 SAP HANA Extended Application Services (or, just XS for short) is a key aspect of SAP HANA as a platform. XS is a small-footprint application server, web server, and basis for an application development platform – that lives inside SAP HANA. XS is not a complete separate technology that happens to be installed on the same hardware server as SAP HANA; XS is actually an extension of, and tightly integrated into, the SAP HANA database. It offers the ability to create applications that have an HTTP-based end-user UI (e.g. browsers and mobile apps), which run directly on SAP HANA without additional external servers or system landscape components.
 

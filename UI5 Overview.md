@@ -1,10 +1,10 @@
-# Architectural overview of a UI5 Application
+## Architectural overview of a UI5 Application
 
 [[images/ui54dummies.png]]
 
 See also [SAPUI5 for dummies](https://blogs.sap.com/2015/09/29/sapui5-for-dummies-what-is-it-and-how-does-it-work/).
 
-# Basic MVC Example
+## Basic MVC Example
 
 [[images/basicmvc.png]]
 

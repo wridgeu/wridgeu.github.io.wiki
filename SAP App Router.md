@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 AppRouter is a Node.js library that is available in the public SAP NPM repository. It represents a single entry point into an application. 
 

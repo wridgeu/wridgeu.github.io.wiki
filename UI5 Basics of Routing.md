@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 Single-page applications based on SAPUI5 can use a so-called “router” to dispatch hash-based URLs to one or more views of the app. Therefore, the router needs to know how to address and show the views. In SAPUI5, we can simply add a routing section to our existing `sap.ui5` section in the descriptor file `manifest.json` to configure the router. 
 

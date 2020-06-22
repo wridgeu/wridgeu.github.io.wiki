@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 This is a collection of several slides from one of the openSAP courses, regarding the topic 'What is CDS?' and some of it's domain specific languages.
 

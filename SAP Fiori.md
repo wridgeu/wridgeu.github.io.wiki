@@ -1,4 +1,4 @@
-# Architecture Overview for Fiori
+## Architecture Overview for Fiori
 
 What is Fiori and why is it important to know in the context of UI5?
 

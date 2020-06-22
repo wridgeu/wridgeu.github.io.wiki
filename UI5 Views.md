@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 There are many different "types" of views in UI5. The most common and widely used one, is the XML view.
 

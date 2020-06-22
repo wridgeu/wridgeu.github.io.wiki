@@ -1,4 +1,4 @@
-# Credits
+## Credits
 
 All credits for the information above (and the code snippets) go to [Wouter Lemaire](https://people.sap.com/wouter.lemaire) and his fantastic blog series from 2015 as well as the UI5 documentation. 
 

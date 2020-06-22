@@ -1,4 +1,4 @@
-# Overview
+## Overview
 
 Binding paths address the different properties and lists in a model and define how a node in the hierarchical data tree can be found. A binding path consists of a number of name tokens, which are separated by a separator char. In all models provided by the framework, the separator char is the slash `'/'`.
 

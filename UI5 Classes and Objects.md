@@ -1,4 +1,4 @@
-# Basic Classes & Objects
+## Basic Classes & Objects
 
 In order to create a class you have to [.extend](https://sapui5.hana.ondemand.com/#/api/sap.ui.base.Object/methods/sap.ui.base.Object.extend) the component/class ["__sap.ui.base.Object__"](https://sapui5.hana.ondemand.com/#/api/sap.ui.base.Object).
 The extended class has a constructor comparable to other languages like ABAP or JAVA for example.

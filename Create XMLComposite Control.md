@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 "Composite controls are controls that combine multiple controls together to form a new reusable control. For example, a simple composite control could consist of both a Label control and a TextBox control." -[Basic Introduction](https://www.codeproject.com/Articles/667191/Composite-Controls)
 
