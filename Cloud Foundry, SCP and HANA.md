@@ -1,5 +1,3 @@
-## Introduction
-
 ## What is SAP Cloud Platform
 
 SAP Cloud Platform (SCP) is a platform-as-a-service (PaaS) product that provides development and runtime environments.
