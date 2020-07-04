@@ -29,6 +29,8 @@ We do this like so:
 
 To learn more about the JavaScript keywords: .bind, .call and .apply [head over to this article](https://www.taniarascia.com/this-bind-call-apply-javascript/).
 
+Another great resource for getting more in-depth knowledge on JS: [Exploring JS](https://exploringjs.com/es2016-es2017/).
+
 Keyword | Description
 --------| ------------
 `.bind` | permanent binding of the `this` context to a function/method
