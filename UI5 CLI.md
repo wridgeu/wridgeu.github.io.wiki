@@ -153,3 +153,4 @@ Although the SAPUI5 libraries are now generally available via [NPM](https://www.
 * [UI5 Tooling](https://sap.github.io/ui5-tooling/)
 * [UI5 Tooling on Github](https://github.com/SAP/ui5-tooling/)
 * [UI5 CLI](https://sap.github.io/ui5-tooling/pages/CLI/)
+* [Manifest Descriptor](https://sapui5.hana.ondemand.com/#/topic/7701636d088147569d99b4f08d418bd9)
