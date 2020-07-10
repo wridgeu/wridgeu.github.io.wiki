@@ -37,6 +37,8 @@ We do this by configuring the `sap.ui.loader` within our `component.js` file. I 
 
 The path to the library consists of `<namespace.projectname.folder.file>` it's a mapping to the virtual path within the application at runtime. The value of `exports` has to match the object that is being exported by the library. For example for the library [highlight.js](https://highlightjs.org/) it's not just `highlight`, it's actually `hljs` => `{exports: "hljs"}`.
 
+Check out the [sap.ui.loader namespace](https://openui5.hana.ondemand.com/api/sap.ui.loader).
+
 ```js
 sap.ui.loader.config({
     async: true,
