@@ -25,6 +25,7 @@
   * [Not Found Page](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Not-Found-Page)
 * [UI5 WebSockets](https://github.com/SAPMarco/SAPMarco.github.io/wiki/UI5-WebSockets)
 * [UI5 CLI](https://github.com/SAPMarco/SAPMarco.github.io/wiki/UI5-CLI)
+  * [UI5 Shims](https://github.com/SAPMarco/SAPMarco.github.io/wiki/UI5-Shims)
 * [SCP/CF & HANA](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Cloud-Foundry,-SCP-and-HANA)
   * [SAP App Router](https://github.com/SAPMarco/SAPMarco.github.io/wiki/SAP-App-Router)
   * [SAP HANA XS](https://github.com/SAPMarco/SAPMarco.github.io/wiki/SAP-HANA-XS)
