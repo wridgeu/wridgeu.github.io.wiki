@@ -130,7 +130,7 @@ In order to consume the library you just use `sap.ui.define` as you're used to. 
 
 The path of the library within the `node_modules` folder is mapped to the `/resources/thirdparty/marked` path at runtime. Inside this folder we can look for our library file `marked.min` the `.js` gets appended by the framework when requiring it.
 
-Check out [Path Mapping of Modules](https://sap.github.io/ui5-tooling/pages/Configuration/#path-mapping-of-modules) from the UI5-Tooling as the Project-Shim we're using here is also of type `module`.
+Check out [Path Mapping of Modules](https://sap.github.io/ui5-tooling/pages/Configuration/#path-mapping-of-modules) as the "Project-Shim" we're using here is also of type `module`.
 
 ```js
 sap.ui.define(["thirdparty/marked/marked.min"], function (markedjs) {
