@@ -35,7 +35,7 @@ Keyword | Description
 --------| ------------
 `.bind` | permanent binding of the `this` context to a function/method
 `.call` & `.apply` | one time execution of a function/method with bound `this` context
-`.call` | (__c__) - __c__ omma separated transfer of arguments like `.call(this, args, ...)`   
+`.call` | (__c__) - __c__ omma separated transfer of arguments like `.call(this, args, ...)`
 `.apply`| (__a__) - __a__ rray separated transfer of arguments like `.apply(this, [args, args]`
 
 ## Child Class

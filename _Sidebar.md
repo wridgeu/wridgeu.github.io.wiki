@@ -24,6 +24,7 @@
 * [UI5 Basics of Routing](https://github.com/SAPMarco/SAPMarco.github.io/wiki/UI5-Basics-of-Routing)
   * [Not Found Page](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Not-Found-Page)
 * [UI5 WebSockets](https://github.com/SAPMarco/SAPMarco.github.io/wiki/UI5-WebSockets)
+* [UI5 Testing](https://github.com/SAPMarco/SAPMarco.github.io/wiki/UI5-Testing)
 * [UI5 CLI](https://github.com/SAPMarco/SAPMarco.github.io/wiki/UI5-CLI)
   * [UI5 Shims](https://github.com/SAPMarco/SAPMarco.github.io/wiki/UI5-Shims)
 * [SCP/CF & HANA](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Cloud-Foundry,-SCP-and-HANA)
