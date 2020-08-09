@@ -119,7 +119,7 @@ Quite noticable here is the *Give, When, Then* pattern.
 
 Here we want to ensure that `qUnit` is loaded, we load the OPA as well as pages & journeys. Finally we start the Test.
 
-Find an example implementation of a `AllJourneys.js` [here](https://github.com/ArnaudBuchholz/training-ui5con18-opa/blob/master/webapp/test/integration/AllJourneys.js) or [here](https://github.com/SAPMarco/UI5-testing/blob/master/webapp/test/integration/AllJourneys.js).
+Find an example implementation of a `AllJourneys.js` file [here](https://github.com/ArnaudBuchholz/training-ui5con18-opa/blob/master/webapp/test/integration/AllJourneys.js) or [here](https://github.com/SAPMarco/UI5-testing/blob/master/webapp/test/integration/AllJourneys.js).
 
 ```js
 sap.ui.require([
