@@ -1,6 +1,4 @@
-## Introduction (WIP)
-
-<!-- TODO: TDD, Robust Code etc... WIP -->
+## Introduction
 
 Some examples are based on the official UI5 documentation walkthrough. Check out the following [example application](https://github.com/SAPMarco/UI5-testing) for a closer look.
 
