@@ -125,7 +125,6 @@ Configuration for the `tsconfig.json` file:
 ```
 
 alternatively: `jsconfig.json` file:
-
 ```json
 {
     "typeAcquisition": {
@@ -134,9 +133,17 @@ alternatively: `jsconfig.json` file:
         ]
     }
 }
-
 ```
-
+or:
+```json
+{
+    "include": [
+        "**/*.js",
+        "**/*.json",
+        "node_modules/@openui5/ts-types/types"
+    ]
+}
+```
 ### Example:
 
 [[images/ui5typescriptcodecompletion.png]]
