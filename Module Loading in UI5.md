@@ -1,4 +1,4 @@
-## Module Loading in UI5
+## Module Loading
 
 UI5 is using an AMD-like module loader. Documentation is available in the SDK: [Loading a Module](https://sapui5.hana.ondemand.com/sdk/#/topic/d12024e38385472a89c1ad204e1edb48).
 
