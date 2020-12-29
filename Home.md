@@ -7,4 +7,6 @@ I also want to use this wiki as anchor point for myself to comeback to and maybe
 
 * [OpenUI5 Markdown Documentation](https://sap.github.io/openui5-docs/#/)
 
+* [Get Started with SAPUI5](https://blogs.sap.com/2020/12/15/learning-sapui5-for-beginners)
+
 * __Note:__ For a general and better navigation, I highly recommend using the sidebar instead of directly clicking through the pages within the wiki itself.
