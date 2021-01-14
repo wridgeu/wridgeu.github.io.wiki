@@ -18,4 +18,4 @@ But it doesn't stop with only controls. You can even extend the UI5 tooling or t
 
 ## Corresponding Playground
 
-You can find my own 'playground' application repository [here on github](https://github.com/SAPMarco/UI5-control-example).
+You can find my own 'playground' application repository [here on github](https://github.com/wridgeu/UI5-control-example).

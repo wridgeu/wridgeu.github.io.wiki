@@ -103,4 +103,4 @@ sap.ui.define([
 <xmlComposite:someControlName label="LabelText" value="someValue" compositeControlEvent="onPress" />
 ```
 
-More information in the [credits](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Credits-UI5-Extensibility), also check out [Wouters](https://blogs.sap.com/2018/05/25/create-your-first-xml-composite-control/) blog post on this topic as I basically took his example.
+More information in the [credits](https://github.com/wridgeu/wridgeu.github.io/wiki/Credits-UI5-Extensibility), also check out [Wouters](https://blogs.sap.com/2018/05/25/create-your-first-xml-composite-control/) blog post on this topic as I basically took his example.

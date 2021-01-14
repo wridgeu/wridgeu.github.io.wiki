@@ -184,7 +184,7 @@ Whenever a hash is added to a URL, the router checks whether there is a route wi
 
 # Example Application
 
-The repository is [here](https://github.com/SAPMarco/UI5-navigation-and-routing).
+The repository is [here](https://github.com/wridgeu/UI5-navigation-and-routing).
 
 # Credits
 

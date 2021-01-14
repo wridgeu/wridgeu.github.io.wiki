@@ -151,4 +151,4 @@ sap.ui.define(["thirdparty/marked/marked.min"], function (markedjs) {
 * [UI5 Tooling RFC 0002 Project Shims](https://github.com/SAP/ui5-tooling/blob/master/rfcs/0002-project-shims.md)
 * [Example Application with Tooling based Project-Shim](https://github.com/exxcellent/ui5tooling-extensibility-showcase/tree/master/demos/ui5tooling-projectshim)
 * [UI5-Loader Config. example for Library-Shimming](https://github.com/christianp86/Trasta/blob/master/webapp/controller/Home.controller.js) by [Chrstian Pfisterer](https://github.com/christianp86)
-* [UI5-Loader Config. + Project-Shim Example (Library Shimming)](https://github.com/SAPMarco/github_pages/commit/81fe853b06bc5bc7bf7aae0996a9692e241ee032)
+* [UI5-Loader Config. + Project-Shim Example (Library Shimming)](https://github.com/wridgeu/github_pages/commit/81fe853b06bc5bc7bf7aae0996a9692e241ee032)

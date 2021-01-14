@@ -1,4 +1,4 @@
-## Instantiation like in [UI5 Overview](https://github.com/SAPMarco/SAPMarco.github.io/wiki/UI5-Overview)
+## Instantiation like in [UI5 Overview](https://github.com/wridgeu/wridgeu.github.io/wiki/UI5-Overview)
 
 [__Shell__](https://sapui5.hana.ondemand.com/#/api/sap.m.Shell) : "The Shell control can be used as root element of applications. It can contain an [App](https://sapui5.hana.ondemand.com/#/api/sap.m.App) or a [SplitApp](https://sapui5.hana.ondemand.com/#/api/sap.m.SplitApp) control. [...]"
 

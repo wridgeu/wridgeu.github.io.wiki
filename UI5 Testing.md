@@ -1,6 +1,6 @@
 ## Introduction
 
-Some examples are based on the official UI5 documentation walkthrough. Check out the following [example application](https://github.com/SAPMarco/UI5-testing) for a closer look.
+Some examples are based on the official UI5 documentation walkthrough. Check out the following [example application](https://github.com/wridgeu/UI5-testing) for a closer look.
 
 ### Testing Pyramid
 
@@ -52,7 +52,7 @@ Quite noticable here is the *Give, When, Then* pattern.
 
     Actual page objects that implement actions & assertions per part of the UI or in other words: An OPA5 Page object is used to group and reuse actions and assertions that are related to a specific part of the screen.
 
-    Find an example implementation of a `Page` [here](https://github.com/ArnaudBuchholz/training-ui5con18-opa/blob/master/webapp/test/integration/pages/Filters.js) or [here](https://github.com/SAPMarco/UI5-testing/blob/master/webapp/test/integration/pages/Worklist.js).
+    Find an example implementation of a `Page` [here](https://github.com/ArnaudBuchholz/training-ui5con18-opa/blob/master/webapp/test/integration/pages/Filters.js) or [here](https://github.com/wridgeu/UI5-testing/blob/master/webapp/test/integration/pages/Worklist.js).
 
     ```js
     // Page scaffold (example impl.)
@@ -84,7 +84,7 @@ Quite noticable here is the *Give, When, Then* pattern.
     * When: execute actions
     * Then: check assertions
 
-    Find an example implementation of a `Journey` [here](https://github.com/ArnaudBuchholz/training-ui5con18-opa/blob/master/webapp/test/integration/TodoListJourney.js) or [here](https://github.com/SAPMarco/UI5-testing/blob/master/webapp/test/integration/WorklistJourney.js).
+    Find an example implementation of a `Journey` [here](https://github.com/ArnaudBuchholz/training-ui5con18-opa/blob/master/webapp/test/integration/TodoListJourney.js) or [here](https://github.com/wridgeu/UI5-testing/blob/master/webapp/test/integration/WorklistJourney.js).
 
     ```js
     // Journey scaffold (example impl.)
@@ -117,7 +117,7 @@ Quite noticable here is the *Give, When, Then* pattern.
 
 Here we want to ensure that `qUnit` is loaded, we load the OPA as well as pages & journeys. Finally we start the Test.
 
-Find an example implementation of a `AllJourneys.js` file [here](https://github.com/ArnaudBuchholz/training-ui5con18-opa/blob/master/webapp/test/integration/AllJourneys.js) or [here](https://github.com/SAPMarco/UI5-testing/blob/master/webapp/test/integration/AllJourneys.js).
+Find an example implementation of a `AllJourneys.js` file [here](https://github.com/ArnaudBuchholz/training-ui5con18-opa/blob/master/webapp/test/integration/AllJourneys.js) or [here](https://github.com/wridgeu/UI5-testing/blob/master/webapp/test/integration/AllJourneys.js).
 
 ```js
 sap.ui.require([
@@ -224,7 +224,7 @@ _oMockServer.setRequests(aRequests);
 
 # Credits
 
-* [Example Application](https://github.com/SAPMarco/UI5-testing)
+* [Example Application](https://github.com/wridgeu/UI5-testing)
 * [UI5 Documentation](https://sapui5.hana.ondemand.com/#/topic/291c9121e6044ab381e0b51716f97f52)
 * [Cookbook for OPA5](https://sapui5.hana.ondemand.com/#/topic/ce4b180d97064ad088a901b53ed48b21.html)
 * [Getting Started](https://sapui5.hana.ondemand.com/#/topic/8b49fc198bf04b2d9800fc37fecbb218.html)

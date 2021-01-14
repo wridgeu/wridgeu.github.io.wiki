@@ -1,4 +1,4 @@
-As we already learned from "[Extending Standard Controls](https://github.com/SAPMarco/SAPMarco.github.io/wiki/Extend-Standard-Controls)", specific controls can either inherit from the base class __"sap/ui/core/Control"__, or from another control.
+As we already learned from "[Extending Standard Controls](https://github.com/wridgeu/wridgeu.github.io/wiki/Extend-Standard-Controls)", specific controls can either inherit from the base class __"sap/ui/core/Control"__, or from another control.
 
 In order to create a new custom control we're going to inherit from the base class _[sap/ui/core/Control](https://sapui5.hana.ondemand.com/#/api/sap.ui.core.Control)_. The created control example will be simplified and use the already existing _label_ control as aggregation to display some text. Our control API (metadata) defines the property "value" which we can use in our XML-View to change the displayed text. As visibility of the aggregated label control is defined as hidden, the control acts as "private" to the "outside world". 
 
