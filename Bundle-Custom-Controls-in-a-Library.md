@@ -1,6 +1,6 @@
 ## Introduction
 
-There is a lot of information about creating libraries. Sadly not many are really "up-to-date" therefore you kind of have to work your way through everything and figure out what works best for you. Since I do not cover a custom library in my _playground_ application, I'll list a few examples together with some info-material at the end of this page.
+There is a lot of information about creating libraries. Sadly not many are really "up-to-date" therefore you kind of have to work your way through everything and figure out what works best for you. Since I do not cover a custom library in my _playground_ application, I'll list a few examples together with some info-material at the end of this page. Also make sure to take a look at this [repository](https://github.com/wridgeu/UI5-custom-library) and all the information linked there.
 
 ## Basic File Structure
 
