@@ -32,5 +32,5 @@
   * [SAP App Router](https://github.com/wridgeu/wridgeu.github.io/wiki/SAP-App-Router)
   * [SAP HANA XS](https://github.com/wridgeu/wridgeu.github.io/wiki/SAP-HANA-XS)
   * [SAP CAP](https://github.com/wridgeu/wridgeu.github.io/wiki/SAP-CAP)
-      * [CDS](https://github.com/wridgeu/wridgeu.github.io/wiki/CDS)
+    * [CDS](https://github.com/wridgeu/wridgeu.github.io/wiki/CDS)
   * [HTML5 Application Repository](https://github.com/wridgeu/wridgeu.github.io/wiki/HTML5-Application-Repository)
