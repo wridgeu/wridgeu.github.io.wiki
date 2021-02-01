@@ -11,6 +11,8 @@ This is a collection of several slides from one of the openSAP courses, regardin
 * The backbone of the SAP Cloud Application Programming Model
 
 [[images/cdsoverview.png]]
+
+
 [[images/whatiscds.png]]
 
 ## Definition Language (CDL)
