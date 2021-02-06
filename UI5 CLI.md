@@ -53,7 +53,7 @@ After having added the configuration within the `ui5-dist.yaml` file, you run th
 
 ```bash
 $> ui5 <command> --config /path/to/ui5-dist.yaml
-``` 
+```
 
 ### UI5 CLI 2.0 Dependency Configuration
 
@@ -64,7 +64,7 @@ You no longer add OpenUI5 or SAPUI5 libraries via npm and the respective `packag
 To make use of dependency declaration via the UI5 CLI and the corresponding `ui5.yaml` you have to specify it's `specVersion` to `2.0`.
 
 ```yaml
-specVersion: '2.0'
+specVersion: '2.2'
 metadata:
   name: <projectNameHere>
 type: application
@@ -93,14 +93,14 @@ Result:
 Some libraries might be for testing and development purposes only and can be flagged as development. This prevents them from being downloaded, unless the current project is the root project.
 
 ```yaml
-specVersion: '2.0'
+specVersion: '2.2'
 # [...]
 framework:
   name: OpenUI5
   version: "1.76.0"
   libraries:
-    - name: sap.ui.core
     - name: sap.m
+    - name: sap.ui.core
     - name: sap.ui.layout
     - name: themelib_sap_fiori_3
     - name: themelib_sap_belize

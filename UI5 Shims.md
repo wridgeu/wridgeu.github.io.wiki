@@ -108,7 +108,7 @@ The following is an example configuration for the [marked.js](https://marked.js.
 
 ```yaml
 ---
-specVersion: "2.1"
+specVersion: "2.2"
 type: project-shim
 metadata:
   name:  projectpages.thirdparty
@@ -116,7 +116,7 @@ kind: extension
 shims:
   configurations:
     marked: # name of module as in package.json
-      specVersion: "2.1"
+      specVersion: "2.2"
       type: module
       metadata:
         name: marked
