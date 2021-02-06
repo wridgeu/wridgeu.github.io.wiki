@@ -51,8 +51,8 @@ resources:
 
 After having added the configuration within the `ui5-dist.yaml` file, you run the CLI with the `--config` flag to change the path to the newly created .yaml file. Without the `--config` flag, the UI5 tooling would always look for standard configuration file (`ui5.yaml`). 
 
-```sh
-ui5 <command> --config /path/to/ui5-dist.yaml
+```bash
+$> ui5 <command> --config /path/to/ui5-dist.yaml
 ``` 
 
 ### UI5 CLI 2.0 Dependency Configuration
@@ -70,18 +70,22 @@ metadata:
 type: application
 ```
 
-Before adding the library dependencies the tooling has to know what framework we're using. SAP added two new commands to the CLI to make it easier for us: `ui5 use <framework><version>` and `ui5 add <library>`. 
+Before adding the library dependencies the tooling has to know what framework we're using. SAP added two new commands to the CLI to make it easier for us: `ui5 use <framework><version>` and `ui5 add <library>`.
 
-Add framework with version `1.76.0`:
+Add framework with specific version `1.76.0`:
 
-```sh
-ui5 use OpenUI5@1.76
+```bash
+$> ui5 use openui5@1.76
+
+# alternatively get the latest version with:
+
+$> ui5 use openui5@latest
 ```
 
 Add a few dependencies:
 
-```sh
-ui5 add sap.ui.core sap.m sap.ui.layout themelib_sap_fiori_3 themelib_sap_belize
+```bash
+$> ui5 add sap.ui.core sap.m sap.ui.layout themelib_sap_fiori_3 themelib_sap_belize
 ```
 
 Result:
