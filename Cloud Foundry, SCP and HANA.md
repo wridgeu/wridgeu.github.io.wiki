@@ -1,4 +1,4 @@
-## What is SAP Cloud Platform renamed to => BTP (Business Technology Platform)
+## What is SAP Cloud Platform (SCP) renamed to => BTP (Business Technology Platform)
 
 SAP Cloud Platform (SCP) is a platform-as-a-service (PaaS) product that provides development and runtime environments.
 
@@ -30,7 +30,7 @@ Classical databases are usually row-oriented whereas SAP HANA databases save dat
 
 ### Row-Oriented vs Column-Oriented
 
-Row-Oriented vs Column-Oriented
+Row-Oriented vs Column-Oriented 
 
 [[images/hanacolumnarstorage.png]]
 
