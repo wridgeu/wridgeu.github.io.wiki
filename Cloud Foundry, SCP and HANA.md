@@ -1,4 +1,4 @@
-## What is SAP Cloud Platform
+## What is SAP Cloud Platform renamed to => BTP (Business Technology Platform)
 
 SAP Cloud Platform (SCP) is a platform-as-a-service (PaaS) product that provides development and runtime environments.
 
