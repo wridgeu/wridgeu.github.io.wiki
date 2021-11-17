@@ -13,5 +13,6 @@ I also want to use this wiki as anchor point for myself to comeback to and maybe
    * [open on github](https://github.com/1DSAG/UI5-Best-Practice)
 
 * [General Performance Improvement Considerations](https://www.youtube.com/watch?v=CBF_8eOjuc8)
+   * [open on github](https://github.com/SAP-samples/devtoberfest-2021-frontend-coding-challenge)
 
 * __Note:__ For a general and better navigation, I highly recommend using the sidebar instead of directly clicking through the pages within the wiki itself.
