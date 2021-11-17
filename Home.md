@@ -9,4 +9,9 @@ I also want to use this wiki as anchor point for myself to comeback to and maybe
 
 * [Get Started with SAPUI5](https://blogs.sap.com/2020/12/15/learning-sapui5-for-beginners)
 
+* [DSAG UI5 Best Practices](https://1dsag.github.io/UI5-Best-Practice/)
+   * [open on github](https://github.com/1DSAG/UI5-Best-Practice)
+
+* [General Performance Improvement Considerations](https://www.youtube.com/watch?v=CBF_8eOjuc8)
+
 * __Note:__ For a general and better navigation, I highly recommend using the sidebar instead of directly clicking through the pages within the wiki itself.
