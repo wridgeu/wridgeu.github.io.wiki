@@ -83,3 +83,7 @@ The following picture illustrates a control tree with V2 renderers (new API) and
 
 * [UI5ers Buzz #52](https://blogs.sap.com/2020/04/20/ui5ers-buzz-52-the-rendering-evolution-semantic-rendering-and-css-variables/)
 * [Rendering Evolution in UI5](https://www.youtube.com/watch?v=gNYQO3F6M2E)
+* [General Understanding of Rendering](https://github.com/SAP/openui5-docs/issues/17)
+* [Preserved Content](https://github.com/SAP/openui5/issues/1162)
+* [The Render Object](https://github.com/SAP/openui5-docs/blob/main/docs/Renderer_Object_c9ab345.md) or [here](https://sapui5.hana.ondemand.com/#/topic/c9ab34570cc14ea5ab72a6d1a4a03e3f)
+* [Writing a Control Renderer](https://github.com/SAP/openui5-docs/blob/main/docs/Writing_a_Control_Renderer_91f3939.md)
