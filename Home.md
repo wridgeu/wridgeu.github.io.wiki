@@ -1,4 +1,3 @@
-![Deployment Task](https://github.com/wridgeu/github_pages/workflows/build%20and%20publish%20personal%20website/badge.svg)
 ![OpenUI5 logo](http://openui5.org/images/OpenUI5_new_big_side.png)
 
 This is a 'learning' wiki. I just want to write down a few things that I've learned or found useful during development. Although I obviously won't document everything that I know or have learned because that is quite possibly way too much effort.
